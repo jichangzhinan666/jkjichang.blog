@@ -1,0 +1,2511 @@
+{
+  "generatedFrom": "机场资料库_34家_全部已核实_2026-12-19.md",
+  "databaseUpdated": "2026-12-19",
+  "brands": {
+    "灵动云": {
+      "name": "灵动云",
+      "enName": null,
+      "title": "灵动云机场测评：IEPL 专线月付 ¥20 起，晚高峰 60 节点延迟实测",
+      "link": "https://varnexa.lingdongaff.com/#/?code=LUCcoYub",
+      "officialUrl": null,
+      "checkedDate": "2026-12-09",
+      "updatedDate": "2026-12-19",
+      "basis": "站长核实数据",
+      "source": "机场资料库_34家_全部已核实_2026-12-19.md（灵动云 章节）",
+      "lineType": "IEPL 专线 + BGP 智能调度，穿云套餐为 IPLC 专线",
+      "regions": "香港、台湾、日本、新加坡、美国，共 5 个地区，60 个节点",
+      "devices": "不限同时在线设备数",
+      "refund": "可申请退款与升级补差价，具体条件以平台指引为准",
+      "payment": "支付宝、USDT；微信支付需联系客服咨询",
+      "trial": "无免费试用",
+      "plans": [
+        {
+          "name": "拂风",
+          "trafficGB": 100,
+          "monthly": 20,
+          "cycles": {
+            "季付": 57,
+            "半年付": 108,
+            "年付": 204,
+            "两年付": 384,
+            "三年付": 540
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "驭浪",
+          "trafficGB": 300,
+          "monthly": 50,
+          "cycles": {
+            "季付": 142.5,
+            "半年付": 270,
+            "年付": 510,
+            "两年付": 960,
+            "三年付": 1350
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "破晓",
+          "trafficGB": 700,
+          "monthly": 100,
+          "cycles": {
+            "季付": 285,
+            "半年付": 540,
+            "年付": 1020,
+            "两年付": 1920,
+            "三年付": 2700
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "凌霄",
+          "trafficGB": 1500,
+          "monthly": 180,
+          "cycles": {
+            "季付": 513,
+            "半年付": 972,
+            "年付": 1836,
+            "两年付": 3456,
+            "三年付": 4860
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        }
+      ],
+      "yearlyPacks": [
+        {
+          "name": "穿云（IPLC 专线）",
+          "trafficGB": 70,
+          "yearly": 99
+        }
+      ],
+      "discount": "季付 95 折、半年付 9 折、年付 85 折、两年付 8 折、三年付 75 折",
+      "starterPack": null,
+      "regularFrom": {
+        "name": "拂风",
+        "trafficGB": 100,
+        "monthly": 20,
+        "cycles": {
+          "季付": 57,
+          "半年付": 108,
+          "年付": 204,
+          "两年付": 384,
+          "三年付": 540
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      },
+      "promo": null,
+      "entry": {
+        "name": "拂风",
+        "trafficGB": 100,
+        "monthly": 20,
+        "cycles": {
+          "季付": 57,
+          "半年付": 108,
+          "年付": 204,
+          "两年付": 384,
+          "三年付": 540
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      }
+    },
+    "暮光加速": {
+      "name": "暮光加速",
+      "enName": "Twilight",
+      "title": "暮光加速机场测评：月付 ¥20 起，凌晨 60 节点延迟实测",
+      "link": "https://varnexa.twilightaff.com/#/?code=J541nwG0",
+      "officialUrl": null,
+      "checkedDate": "2026-12-09",
+      "updatedDate": "2026-12-19",
+      "basis": "站长核实数据",
+      "source": "机场资料库_34家_全部已核实_2026-12-19.md（暮光加速 章节）",
+      "lineType": "BGP 智能路由 + IPLC 专线出口",
+      "regions": "香港、台湾、日本、新加坡、美国，共 5 个地区，60 个节点",
+      "devices": "不限同时在线设备数",
+      "refund": "提供退款，具体条件请先询问客服",
+      "payment": "支付宝；微信、USDT 需联系客服",
+      "trial": "无免费试用",
+      "plans": [
+        {
+          "name": "基础版",
+          "trafficGB": 120,
+          "monthly": 20,
+          "cycles": {
+            "季付": 57,
+            "半年付": 108,
+            "年付": 204
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "标准版",
+          "trafficGB": 300,
+          "monthly": 40,
+          "cycles": {
+            "季付": 114,
+            "半年付": 216,
+            "年付": 408
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "旗舰版",
+          "trafficGB": 700,
+          "monthly": 100,
+          "cycles": {
+            "季付": 285,
+            "半年付": 540,
+            "年付": 1020
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "至尊版",
+          "trafficGB": 1500,
+          "monthly": 180,
+          "cycles": {
+            "季付": 513,
+            "半年付": 972,
+            "年付": 1836
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        }
+      ],
+      "yearlyPacks": [
+        {
+          "name": "年付轻量版",
+          "trafficGB": 70,
+          "yearly": 109
+        }
+      ],
+      "discount": null,
+      "starterPack": null,
+      "regularFrom": {
+        "name": "基础版",
+        "trafficGB": 120,
+        "monthly": 20,
+        "cycles": {
+          "季付": 57,
+          "半年付": 108,
+          "年付": 204
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      },
+      "promo": null,
+      "entry": {
+        "name": "基础版",
+        "trafficGB": 120,
+        "monthly": 20,
+        "cycles": {
+          "季付": 57,
+          "半年付": 108,
+          "年付": 204
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      }
+    },
+    "微风网络": {
+      "name": "微风网络",
+      "enName": "Breezenet",
+      "title": "微风网络机场测评：全 IPLC 专线，月付 ¥25 含 200 GB",
+      "link": "https://edp01.breezenetaff.com/#/?code=ERPDWCI0",
+      "officialUrl": null,
+      "checkedDate": "2026-12-09",
+      "updatedDate": "2026-12-19",
+      "basis": "站长核实数据",
+      "source": "机场资料库_34家_全部已核实_2026-12-19.md（微风网络 章节）",
+      "lineType": "全 IPLC 专线",
+      "regions": "香港、台湾、日本、新加坡、美国，共 5 个地区，53 个节点（品牌方测速样本为 50 个）",
+      "devices": "不限同时在线设备数，所有设备共用同一份流量",
+      "refund": "不支持退款",
+      "payment": "支付宝、微信、USDT",
+      "trial": "无免费试用",
+      "plans": [
+        {
+          "name": "乘风（Riding）",
+          "trafficGB": 200,
+          "monthly": 25,
+          "cycles": {
+            "季付": 67,
+            "半年付": 127,
+            "年付": 240
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "破风（Breaking）",
+          "trafficGB": 500,
+          "monthly": 55,
+          "cycles": {
+            "季付": 148,
+            "半年付": 280,
+            "年付": 528
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "御风（Mastery）",
+          "trafficGB": 1200,
+          "monthly": 125,
+          "cycles": {
+            "季付": 337,
+            "半年付": 637,
+            "年付": 998
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        }
+      ],
+      "yearlyPacks": [
+        {
+          "name": "清风（Breeze）",
+          "trafficGB": 60,
+          "yearly": 99
+        }
+      ],
+      "discount": null,
+      "starterPack": null,
+      "regularFrom": {
+        "name": "乘风（Riding）",
+        "trafficGB": 200,
+        "monthly": 25,
+        "cycles": {
+          "季付": 67,
+          "半年付": 127,
+          "年付": 240
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      },
+      "promo": null,
+      "entry": {
+        "name": "乘风（Riding）",
+        "trafficGB": 200,
+        "monthly": 25,
+        "cycles": {
+          "季付": 67,
+          "半年付": 127,
+          "年付": 240
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      }
+    },
+    "飞猫云": {
+      "name": "飞猫云",
+      "enName": "FlyCat Cloud",
+      "title": "飞猫云机场测评：月付 ¥25 起，学生年付 ¥84，午间节点延迟实测",
+      "link": "https://flycat1.flycatvipaff.cc/#/?code=Sy0560Tc",
+      "officialUrl": null,
+      "checkedDate": "2026-12-09",
+      "updatedDate": "2026-12-19",
+      "basis": "站长核实数据",
+      "source": "机场资料库_34家_全部已核实_2026-12-19.md（飞猫云 章节）",
+      "lineType": "全 IPLC 专线",
+      "regions": "香港、台湾、日本、新加坡、美国、韩国、马来西亚、越南、菲律宾、泰国、印度、英国、法国、德国、阿根廷等，共 63 个节点",
+      "devices": "不限同时在线设备数",
+      "refund": "需联系客服，根据订单条款处理",
+      "payment": "支付宝、微信、USDT",
+      "trial": "无免费试用",
+      "plans": [
+        {
+          "name": "星耀版",
+          "trafficGB": 150,
+          "monthly": 25,
+          "cycles": {
+            "季付": 67,
+            "半年付": 127,
+            "年付": 240
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "星环版",
+          "trafficGB": 300,
+          "monthly": 45,
+          "cycles": {
+            "季付": 121,
+            "半年付": 229,
+            "年付": 432
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "银河版",
+          "trafficGB": 600,
+          "monthly": 85,
+          "cycles": {
+            "季付": 229,
+            "半年付": 433,
+            "年付": 816
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "宇宙版",
+          "trafficGB": 1000,
+          "monthly": 150,
+          "cycles": {
+            "季付": 400,
+            "半年付": 750,
+            "年付": 1360
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        }
+      ],
+      "yearlyPacks": [
+        {
+          "name": "学生版",
+          "trafficGB": 50,
+          "yearly": 84
+        }
+      ],
+      "discount": "年付 8 折、两年付 7 折、三年付 6 折，长期有效",
+      "starterPack": null,
+      "regularFrom": {
+        "name": "星耀版",
+        "trafficGB": 150,
+        "monthly": 25,
+        "cycles": {
+          "季付": 67,
+          "半年付": 127,
+          "年付": 240
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      },
+      "promo": null,
+      "entry": {
+        "name": "星耀版",
+        "trafficGB": 150,
+        "monthly": 25,
+        "cycles": {
+          "季付": 67,
+          "半年付": 127,
+          "年付": 240
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      }
+    },
+    "大佬云": {
+      "name": "大佬云",
+      "enName": "DalaoYun",
+      "title": "大佬云机场测评：IEPL 专线，月付 ¥19.99 起",
+      "link": "https://a01vipaff.dalaoyunaff.com/#/?code=VNBNRLZL",
+      "officialUrl": null,
+      "checkedDate": "2026-12-09",
+      "updatedDate": "2026-12-19",
+      "basis": "站长核实数据",
+      "source": "机场资料库_34家_全部已核实_2026-12-19.md（大佬云 章节）",
+      "lineType": "IEPL 专线",
+      "regions": "香港、台湾、日本、新加坡、美国，共 5 个地区，60 个节点",
+      "devices": "不限同时在线设备数",
+      "refund": "需联系客服申请退款",
+      "payment": "仅支持支付宝",
+      "trial": "官方不提供试用",
+      "plans": [
+        {
+          "name": "初云·福利版",
+          "trafficGB": 120,
+          "monthly": 19.99,
+          "cycles": {},
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "初云·进阶版",
+          "trafficGB": 150,
+          "monthly": 25,
+          "cycles": {},
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "凌云·基础版",
+          "trafficGB": 300,
+          "monthly": 43,
+          "cycles": {
+            "季付": 123,
+            "年付": 408
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "御云·高级版",
+          "trafficGB": 600,
+          "monthly": 73,
+          "cycles": {
+            "季付": 210,
+            "年付": 696
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        }
+      ],
+      "yearlyPacks": [
+        {
+          "name": "年付活动包",
+          "trafficGB": 60,
+          "yearly": 96
+        }
+      ],
+      "discount": null,
+      "starterPack": null,
+      "regularFrom": {
+        "name": "初云·福利版",
+        "trafficGB": 120,
+        "monthly": 19.99,
+        "cycles": {},
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      },
+      "promo": null,
+      "entry": {
+        "name": "初云·福利版",
+        "trafficGB": 120,
+        "monthly": 19.99,
+        "cycles": {},
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      }
+    },
+    "飞V": {
+      "name": "飞V",
+      "enName": "FlyV",
+      "title": "飞V（FlyV）机场测评：月付 ¥25 起，傍晚 60 节点延迟实测",
+      "link": "https://varnexa.flyvaff.com/#/?code=RQu8TVtE",
+      "officialUrl": "https://flyv.site",
+      "checkedDate": "2026-12-09",
+      "updatedDate": "2026-12-19",
+      "basis": "站长核实数据",
+      "source": "机场资料库_34家_全部已核实_2026-12-19.md（飞V 章节）",
+      "lineType": null,
+      "regions": "香港、台湾、日本、新加坡、美国，共 5 个地区，60个节点",
+      "devices": "常规周期套餐不限同时在线设备数，所有设备共享同一套餐流量",
+      "refund": "联系客服确认订单退款条件",
+      "payment": "支付宝、微信、USDT（以订单结算页面为准）",
+      "trial": "需联系客服",
+      "plans": [
+        {
+          "name": "入门方案",
+          "trafficGB": 150,
+          "monthly": 25,
+          "cycles": {
+            "季付": 71.25,
+            "半年付": 135,
+            "年付": 255
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "进阶方案",
+          "trafficGB": 380,
+          "monthly": 50,
+          "cycles": {
+            "季付": 142.5,
+            "半年付": 270,
+            "年付": 510
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "高端方案",
+          "trafficGB": 800,
+          "monthly": 110,
+          "cycles": {
+            "季付": 313.5,
+            "半年付": 594,
+            "年付": 1122
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "商业方案",
+          "trafficGB": 1800,
+          "monthly": 190,
+          "cycles": {
+            "季付": 541.5,
+            "半年付": 1026,
+            "年付": 1938
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        }
+      ],
+      "yearlyPacks": [
+        {
+          "name": "年付标准轻量版",
+          "trafficGB": 65,
+          "yearly": 99
+        }
+      ],
+      "discount": null,
+      "starterPack": null,
+      "regularFrom": {
+        "name": "入门方案",
+        "trafficGB": 150,
+        "monthly": 25,
+        "cycles": {
+          "季付": 71.25,
+          "半年付": 135,
+          "年付": 255
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      },
+      "promo": null,
+      "entry": {
+        "name": "入门方案",
+        "trafficGB": 150,
+        "monthly": 25,
+        "cycles": {
+          "季付": 71.25,
+          "半年付": 135,
+          "年付": 255
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      }
+    },
+    "浪网": {
+      "name": "浪网",
+      "enName": "WaveNet",
+      "title": "浪网（WaveNet）机场测评：IEPL 专线月付 ¥30 起，最高每月 2 TB",
+      "link": "https://varnexa.wavenetaff.com/#/?code=auP9Tve0",
+      "officialUrl": null,
+      "checkedDate": "2026-12-09",
+      "updatedDate": "2026-12-19",
+      "basis": "站长核实数据",
+      "source": "机场资料库_34家_全部已核实_2026-12-19.md（浪网 章节）",
+      "lineType": "企业级 IEPL 专线 + 三网优化 + 智能负载均衡",
+      "regions": "香港、台湾、日本、新加坡、美国，共 5 个地区，60 个节点",
+      "devices": "不限同时在线设备数",
+      "refund": "需联系客服",
+      "payment": "支付宝、微信、USDT",
+      "trial": "需联系客服",
+      "plans": [
+        {
+          "name": "入门",
+          "trafficGB": 150,
+          "monthly": 30,
+          "cycles": {
+            "季付": 85.5,
+            "半年付": 162,
+            "年付": 306
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "进阶",
+          "trafficGB": 400,
+          "monthly": 70,
+          "cycles": {
+            "季付": 199.5,
+            "半年付": 378,
+            "年付": 714
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "高端",
+          "trafficGB": 800,
+          "monthly": 120,
+          "cycles": {
+            "季付": 342,
+            "半年付": 648,
+            "年付": 1224
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "商业",
+          "trafficGB": 2000,
+          "monthly": 200,
+          "cycles": {
+            "季付": 570,
+            "半年付": 1080,
+            "年付": 2040
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        }
+      ],
+      "yearlyPacks": [
+        {
+          "name": "年付标准（全 IPLC 专线）",
+          "trafficGB": 80,
+          "yearly": 119
+        }
+      ],
+      "discount": "季付 95 折、半年付 9 折、年付 85 折",
+      "starterPack": null,
+      "regularFrom": {
+        "name": "入门",
+        "trafficGB": 150,
+        "monthly": 30,
+        "cycles": {
+          "季付": 85.5,
+          "半年付": 162,
+          "年付": 306
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      },
+      "promo": null,
+      "entry": {
+        "name": "入门",
+        "trafficGB": 150,
+        "monthly": 30,
+        "cycles": {
+          "季付": 85.5,
+          "半年付": 162,
+          "年付": 306
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      }
+    },
+    "隐形人": {
+      "name": "隐形人",
+      "enName": "Invisible Network",
+      "title": "隐形人机场测评：IEPL 专线月付 ¥24 起，早间 60 节点延迟实测",
+      "link": "https://varnexa.invisibleaff.com/#/?code=EK3xs9ZO",
+      "officialUrl": null,
+      "checkedDate": "2026-12-09",
+      "updatedDate": "2026-12-19",
+      "basis": "站长核实数据",
+      "source": "机场资料库_34家_全部已核实_2026-12-19.md（隐形人 章节）",
+      "lineType": "全节点 IEPL 专线 + BGP 智能优化",
+      "regions": "香港、台湾、日本、新加坡、美国，共 5 个地区，60 个节点",
+      "devices": "周期套餐不限设备；一次性流量包限 1 / 2 / 3 台",
+      "refund": "支持不满意退款，适用范围以条款为准",
+      "payment": "支付宝、微信、USDT",
+      "trial": "无免费试用",
+      "plans": [
+        {
+          "name": "白银纪元",
+          "trafficGB": 144,
+          "monthly": 24,
+          "cycles": {
+            "季付": 68.4,
+            "半年付": 129.6,
+            "年付": 244.8
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "黄金序列",
+          "trafficGB": 360,
+          "monthly": 48,
+          "cycles": {
+            "季付": 136.8,
+            "半年付": 259.2,
+            "年付": 489.6
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "铂金至臻",
+          "trafficGB": 750,
+          "monthly": 105,
+          "cycles": {
+            "季付": 299.25,
+            "半年付": 567,
+            "年付": 1071
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "钻石穹顶",
+          "trafficGB": 1600,
+          "monthly": 185,
+          "cycles": {
+            "季付": 527.25,
+            "半年付": 999,
+            "年付": 1887
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        }
+      ],
+      "yearlyPacks": [
+        {
+          "name": "星耀风暴",
+          "trafficGB": 80,
+          "yearly": 109
+        }
+      ],
+      "discount": "季付 95 折、半年付 9 折、年付 85 折",
+      "starterPack": null,
+      "regularFrom": {
+        "name": "白银纪元",
+        "trafficGB": 144,
+        "monthly": 24,
+        "cycles": {
+          "季付": 68.4,
+          "半年付": 129.6,
+          "年付": 244.8
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      },
+      "promo": null,
+      "entry": {
+        "name": "白银纪元",
+        "trafficGB": 144,
+        "monthly": 24,
+        "cycles": {
+          "季付": 68.4,
+          "半年付": 129.6,
+          "年付": 244.8
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      }
+    },
+    "梯子云": {
+      "name": "梯子云",
+      "enName": "LadderCloud",
+      "title": "梯子云机场测评：四档套餐月付 ¥25 起，下午节点延迟实测",
+      "link": "https://tiziy01.ladderaff.com/#/?code=LGBPYVFE",
+      "officialUrl": null,
+      "checkedDate": "2026-12-09",
+      "updatedDate": "2026-12-14",
+      "basis": "站长核实数据",
+      "source": "机场资料库_34家_全部已核实_2026-12-19.md（梯子云 章节）",
+      "lineType": null,
+      "regions": "香港、台湾、日本、新加坡、美国，共 5 个地区，60 个节点",
+      "devices": "不限同时在线设备数",
+      "refund": "未见正式退款政策，以面板条款或客服书面答复为准",
+      "payment": "支付宝、微信、USDT",
+      "trial": "未见免费试用说明",
+      "plans": [
+        {
+          "name": "初阶网络·基础视界",
+          "trafficGB": 125,
+          "monthly": 25,
+          "cycles": {
+            "季付": 71.25,
+            "半年付": 135,
+            "年付": 255,
+            "两年付": 480,
+            "三年付": 675
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "中阶加速·极清多线",
+          "trafficGB": 350,
+          "monthly": 60,
+          "cycles": {
+            "季付": 171,
+            "半年付": 324,
+            "年付": 612,
+            "两年付": 1152,
+            "三年付": 1620
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "高阶专线·全球智联",
+          "trafficGB": 750,
+          "monthly": 110,
+          "cycles": {
+            "季付": 313.5,
+            "半年付": 594,
+            "年付": 1122,
+            "两年付": 2112,
+            "三年付": 2970
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "顶阶商业·全球骨干",
+          "trafficGB": 1600,
+          "monthly": 190,
+          "cycles": {
+            "季付": 541.5,
+            "半年付": 1026,
+            "年付": 1938,
+            "两年付": 3648,
+            "三年付": 5130
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        }
+      ],
+      "yearlyPacks": [
+        {
+          "name": "天梯随行·年度保活方案",
+          "trafficGB": 60,
+          "yearly": 89
+        }
+      ],
+      "discount": "季付 95 折、半年付 9 折、年付 85 折、两年付 8 折、三年付 75 折",
+      "starterPack": null,
+      "regularFrom": {
+        "name": "初阶网络·基础视界",
+        "trafficGB": 125,
+        "monthly": 25,
+        "cycles": {
+          "季付": 71.25,
+          "半年付": 135,
+          "年付": 255,
+          "两年付": 480,
+          "三年付": 675
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      },
+      "promo": null,
+      "entry": {
+        "name": "初阶网络·基础视界",
+        "trafficGB": 125,
+        "monthly": 25,
+        "cycles": {
+          "季付": 71.25,
+          "半年付": 135,
+          "年付": 255,
+          "两年付": 480,
+          "三年付": 675
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      }
+    },
+    "无忧连接": {
+      "name": "无忧连接",
+      "enName": "WuyouLink",
+      "title": "无忧连接机场测评：月付 ¥25 起，年付 MINI ¥79",
+      "link": "https://wep01.worryfreeaff.com/#/?code=FCliUHlf",
+      "officialUrl": null,
+      "checkedDate": "2026-12-13",
+      "updatedDate": "2026-12-19",
+      "basis": "站长核实数据与官网套餐页截图",
+      "source": "机场资料库_34家_全部已核实_2026-12-19.md（无忧连接 章节）",
+      "lineType": "IPLC 专线（舒心为高级 IPLC，省心、MINI 为黄金 IPLC，随心、忘忧与永久不限时包为钻石 IPLC）；顶级专线·钻石无忧链接为 IEPL 专线，单节点峰值 2.5 Gbps",
+      "regions": "香港、台湾、日本、新加坡、美国，共 5 个地区，50 个节点",
+      "devices": "不限同时在线设备数",
+      "refund": "依实际订单条件处理，以客服答复为准",
+      "payment": "支付宝、微信、USDT",
+      "trial": "无免费试用，可购买常规月付套餐体验",
+      "plans": [
+        {
+          "name": "舒心链接",
+          "trafficGB": 160,
+          "monthly": 25,
+          "cycles": {
+            "季付": 67,
+            "半年付": 127,
+            "年付": 240
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "省心链接",
+          "trafficGB": 350,
+          "monthly": 45,
+          "cycles": {
+            "季付": 121,
+            "半年付": 229,
+            "年付": 432
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "随心链接",
+          "trafficGB": 600,
+          "monthly": 77,
+          "cycles": {
+            "季付": 207,
+            "半年付": 392,
+            "年付": 739
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "忘忧链接",
+          "trafficGB": 1000,
+          "monthly": 117,
+          "cycles": {
+            "季付": 315,
+            "半年付": 596,
+            "年付": 1123
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "顶级专线·钻石无忧链接（IEPL 专线，原生 IP）",
+          "trafficGB": 150,
+          "monthly": 79,
+          "cycles": {
+            "季付": 230,
+            "半年付": 450,
+            "年付": 800
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        }
+      ],
+      "yearlyPacks": [
+        {
+          "name": "MINI·年付链接（黄金 IPLC 专线）",
+          "trafficGB": 50,
+          "yearly": 79
+        }
+      ],
+      "discount": null,
+      "starterPack": null,
+      "regularFrom": {
+        "name": "舒心链接",
+        "trafficGB": 160,
+        "monthly": 25,
+        "cycles": {
+          "季付": 67,
+          "半年付": 127,
+          "年付": 240
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      },
+      "promo": null,
+      "entry": {
+        "name": "舒心链接",
+        "trafficGB": 160,
+        "monthly": 25,
+        "cycles": {
+          "季付": 67,
+          "半年付": 127,
+          "年付": 240
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      }
+    },
+    "Firefly": {
+      "name": "Firefly",
+      "enName": "Firefly",
+      "title": "Firefly 机场测评：IPLC 专线，月付 ¥25 含 150 GB",
+      "link": "https://vip02.fireflyaff.com/#/?code=xoDD1QBg",
+      "officialUrl": null,
+      "checkedDate": "2026-12-09",
+      "updatedDate": "2026-12-14",
+      "basis": "站长核实数据",
+      "source": "机场资料库_34家_全部已核实_2026-12-19.md（Firefly 章节）",
+      "lineType": "IPLC 专线",
+      "regions": "香港、台湾、日本、新加坡、美国，共 5 个地区，49 个节点",
+      "devices": "不限同时在线设备数",
+      "refund": "通过工单申请，以客服答复为准",
+      "payment": "支付宝、USDT",
+      "trial": "无免费试用，可购买最低月付套餐体验",
+      "plans": [
+        {
+          "name": "Lite",
+          "trafficGB": 150,
+          "monthly": 25,
+          "cycles": {
+            "季付": 67,
+            "年付": 240
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "Plus",
+          "trafficGB": 300,
+          "monthly": 45,
+          "cycles": {
+            "季付": 121,
+            "年付": 432
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "Blaze",
+          "trafficGB": 600,
+          "monthly": 85,
+          "cycles": {
+            "季付": 229,
+            "年付": 816
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "Nova",
+          "trafficGB": 1000,
+          "monthly": 150,
+          "cycles": {
+            "季付": 400,
+            "年付": 1360
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        }
+      ],
+      "yearlyPacks": [
+        {
+          "name": "年付版",
+          "trafficGB": 60,
+          "yearly": 96
+        }
+      ],
+      "discount": null,
+      "starterPack": null,
+      "regularFrom": {
+        "name": "Lite",
+        "trafficGB": 150,
+        "monthly": 25,
+        "cycles": {
+          "季付": 67,
+          "年付": 240
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      },
+      "promo": null,
+      "entry": {
+        "name": "Lite",
+        "trafficGB": 150,
+        "monthly": 25,
+        "cycles": {
+          "季付": 67,
+          "年付": 240
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      }
+    },
+    "全球云": {
+      "name": "全球云",
+      "enName": "QuanQiu Cloud",
+      "title": "全球云机场测评：月付 ¥20 起，最高每月 1500 GB",
+      "link": "https://n3oplhjnm.quanqiugttt1.club/#/?code=dNDKX0yU",
+      "officialUrl": null,
+      "checkedDate": "2026-12-09",
+      "updatedDate": "2026-12-19",
+      "basis": "站长核实数据",
+      "source": "机场资料库_34家_全部已核实_2026-12-19.md（全球云 章节）",
+      "lineType": "BGP 智能优化 + 专线出口；轻量版为 IPLC 专线",
+      "regions": "香港、台湾、日本、新加坡、美国，共 5 个地区，60 个节点",
+      "devices": "不限同时在线设备数",
+      "refund": "以客服答复为准",
+      "payment": "支付宝、微信、USDT",
+      "trial": "需联系客服询问",
+      "plans": [
+        {
+          "name": "入门方案",
+          "trafficGB": 120,
+          "monthly": 20,
+          "cycles": {
+            "季付": 54,
+            "半年付": 102,
+            "年付": 192
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "进阶方案",
+          "trafficGB": 300,
+          "monthly": 40,
+          "cycles": {
+            "季付": 108,
+            "半年付": 204,
+            "年付": 384
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "高端方案",
+          "trafficGB": 700,
+          "monthly": 100,
+          "cycles": {
+            "季付": 270,
+            "半年付": 510,
+            "年付": 960
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "商业方案",
+          "trafficGB": 1500,
+          "monthly": 180,
+          "cycles": {
+            "季付": 486,
+            "半年付": 918,
+            "年付": 1728
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        }
+      ],
+      "yearlyPacks": [
+        {
+          "name": "轻量版（全 IPLC 专线）",
+          "trafficGB": 59,
+          "yearly": 99
+        }
+      ],
+      "discount": "季付 9 折、半年付 85 折、年付 8 折、两年付 7 折、三年付 6 折",
+      "starterPack": null,
+      "regularFrom": {
+        "name": "入门方案",
+        "trafficGB": 120,
+        "monthly": 20,
+        "cycles": {
+          "季付": 54,
+          "半年付": 102,
+          "年付": 192
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      },
+      "promo": null,
+      "entry": {
+        "name": "入门方案",
+        "trafficGB": 120,
+        "monthly": 20,
+        "cycles": {
+          "季付": 54,
+          "半年付": 102,
+          "年付": 192
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      }
+    },
+    "唯兔云": {
+      "name": "唯兔云",
+      "enName": "OnlyRabbit",
+      "title": "唯兔云（V2云）机场测评：月付 ¥19.9 起，65 个节点",
+      "link": "https://fast.v2yunvipaff.com/#/?code=j6Rl9xQZ",
+      "officialUrl": null,
+      "checkedDate": "2026-12-09",
+      "updatedDate": "2026-12-19",
+      "basis": "站长核实数据",
+      "source": "机场资料库_34家_全部已核实_2026-12-19.md（唯兔云 章节）",
+      "lineType": "全 IPLC 专线；年付加强专线为 IEPL；另有备用直连节点",
+      "regions": "香港、台湾、日本、新加坡、美国、马来西亚、欧洲，共 7 个地区，65 个节点",
+      "devices": "不限同时在线设备数",
+      "refund": "依实际订单处理，不公布固定比例和期限",
+      "payment": "支付宝、微信、USDT",
+      "trial": "无免费试用，可购买普通版月付套餐体验",
+      "plans": [
+        {
+          "name": "普通版",
+          "trafficGB": 150,
+          "monthly": 19.9,
+          "cycles": {
+            "季付": 53.9,
+            "半年付": 101.9,
+            "年付": 191.9
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "进阶版",
+          "trafficGB": 200,
+          "monthly": 29.9,
+          "cycles": {
+            "季付": 80.9,
+            "半年付": 152.9,
+            "年付": 286.9
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "专业版",
+          "trafficGB": 500,
+          "monthly": 59.9,
+          "cycles": {
+            "季付": 161.9,
+            "半年付": 305.9,
+            "年付": 547.9
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "至尊版",
+          "trafficGB": 1000,
+          "monthly": 119.9,
+          "cycles": {
+            "季付": 323.9,
+            "半年付": 611.9,
+            "年付": 1150.9
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "节假日限时",
+          "trafficGB": 100,
+          "monthly": 14.9,
+          "cycles": {
+            "季付": 40.9,
+            "半年付": 75.9,
+            "年付": 149.9
+          },
+          "isStarterPack": false,
+          "isPromo": true,
+          "note": "限时开放"
+        }
+      ],
+      "yearlyPacks": [
+        {
+          "name": "年付版限量款（全 IPLC 专线）",
+          "trafficGB": 45,
+          "yearly": 79.9
+        },
+        {
+          "name": "年付加强专线（IEPL）",
+          "trafficGB": 75,
+          "yearly": 120
+        }
+      ],
+      "discount": "年付 8 折、两年付 7 折、三年付 6 折，节日活动可再打折",
+      "starterPack": null,
+      "regularFrom": {
+        "name": "普通版",
+        "trafficGB": 150,
+        "monthly": 19.9,
+        "cycles": {
+          "季付": 53.9,
+          "半年付": 101.9,
+          "年付": 191.9
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      },
+      "promo": {
+        "name": "节假日限时",
+        "trafficGB": 100,
+        "monthly": 14.9,
+        "cycles": {
+          "季付": 40.9,
+          "半年付": 75.9,
+          "年付": 149.9
+        },
+        "isStarterPack": false,
+        "isPromo": true,
+        "note": "限时开放"
+      },
+      "entry": {
+        "name": "普通版",
+        "trafficGB": 150,
+        "monthly": 19.9,
+        "cycles": {
+          "季付": 53.9,
+          "半年付": 101.9,
+          "年付": 191.9
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      }
+    },
+    "灵猫网络": {
+      "name": "灵猫网络",
+      "enName": "CivetNet",
+      "title": "灵猫网络机场测评：月付 ¥25 起，年付 Big ¥295",
+      "link": "https://vip02.civetaff.com/#/?code=V5tYYZpW",
+      "officialUrl": null,
+      "checkedDate": "2026-12-09",
+      "updatedDate": "2026-12-19",
+      "basis": "站长核实数据",
+      "source": "机场资料库_34家_全部已核实_2026-12-19.md（灵猫网络 章节）",
+      "lineType": "全 IPLC 专线",
+      "regions": "香港、台湾、日本、新加坡、美国，共 5 个地区，50 个节点",
+      "devices": "不限同时在线设备数",
+      "refund": "未公布正式退款条款，需咨询客服",
+      "payment": "支付宝、微信",
+      "trial": "无免费试用",
+      "plans": [
+        {
+          "name": "Small",
+          "trafficGB": 150,
+          "monthly": 25,
+          "cycles": {
+            "季付": 65,
+            "年付": 195
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "Big",
+          "trafficGB": 300,
+          "monthly": 45,
+          "cycles": {
+            "季付": 125,
+            "年付": 295
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        }
+      ],
+      "yearlyPacks": [
+        {
+          "name": "年付小包",
+          "trafficGB": 45,
+          "yearly": 85
+        }
+      ],
+      "discount": null,
+      "starterPack": null,
+      "regularFrom": {
+        "name": "Small",
+        "trafficGB": 150,
+        "monthly": 25,
+        "cycles": {
+          "季付": 65,
+          "年付": 195
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      },
+      "promo": null,
+      "entry": {
+        "name": "Small",
+        "trafficGB": 150,
+        "monthly": 25,
+        "cycles": {
+          "季付": 65,
+          "年付": 195
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      }
+    },
+    "跨界云": {
+      "name": "跨界云",
+      "enName": "KuaJie",
+      "title": "跨界云机场测评：月付 ¥20 起，1800 GB 月付 ¥130",
+      "link": "https://vip02.kuajieaff.com/#/?code=RRYaGiux",
+      "officialUrl": null,
+      "checkedDate": "2026-12-09",
+      "updatedDate": "2026-12-14",
+      "basis": "站长核实数据",
+      "source": "机场资料库_34家_全部已核实_2026-12-19.md（跨界云 章节）",
+      "lineType": "IPLC 专线",
+      "regions": "香港、台湾、日本、新加坡、美国，共 5 个地区，50 个节点",
+      "devices": "不限登录设备数",
+      "refund": "可通过工单申请，以客服答复为准",
+      "payment": "支付宝、微信",
+      "trial": "无免费试用",
+      "plans": [
+        {
+          "name": "轻云 Lite",
+          "trafficGB": 120,
+          "monthly": 20,
+          "cycles": {
+            "季付": 54,
+            "年付": 192
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "跃云 Leap",
+          "trafficGB": 330,
+          "monthly": 40,
+          "cycles": {
+            "年付": 384
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": "没有季付"
+        },
+        {
+          "name": "凌云 Soar",
+          "trafficGB": 830,
+          "monthly": 90,
+          "cycles": {
+            "年付": 864
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": "没有季付"
+        },
+        {
+          "name": "无界 Infinity",
+          "trafficGB": 1800,
+          "monthly": 130,
+          "cycles": {
+            "年付": 1248
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": "没有季付"
+        }
+      ],
+      "yearlyPacks": [
+        {
+          "name": "跨界年付版",
+          "trafficGB": 60,
+          "yearly": 96
+        }
+      ],
+      "discount": null,
+      "starterPack": null,
+      "regularFrom": {
+        "name": "轻云 Lite",
+        "trafficGB": 120,
+        "monthly": 20,
+        "cycles": {
+          "季付": 54,
+          "年付": 192
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      },
+      "promo": null,
+      "entry": {
+        "name": "轻云 Lite",
+        "trafficGB": 120,
+        "monthly": 20,
+        "cycles": {
+          "季付": 54,
+          "年付": 192
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      }
+    },
+    "闪跃": {
+      "name": "闪跃",
+      "enName": "FlashLeap",
+      "title": "闪跃（FlashLeap）机场测评：IPLC 专线，月付 ¥24 起",
+      "link": "https://vip02.flashleapaff.com/#/?code=lD8lLXqy",
+      "officialUrl": null,
+      "checkedDate": "2026-12-09",
+      "updatedDate": "2026-12-09",
+      "basis": "站长核实数据",
+      "source": "机场资料库_34家_全部已核实_2026-12-19.md（闪跃 章节）",
+      "lineType": "全 IPLC 专线",
+      "regions": "香港、台湾、日本、新加坡、美国，共 5 个地区，50 个节点",
+      "devices": "全套餐不限设备",
+      "refund": "可通过工单申请，以客服答复为准",
+      "payment": "支付宝、微信、USDT",
+      "trial": "无免费试用",
+      "plans": [
+        {
+          "name": "闪动 Flicker",
+          "trafficGB": 150,
+          "monthly": 24,
+          "cycles": {
+            "季付": 64,
+            "年付": 230
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "飞跃 Leap",
+          "trafficGB": 300,
+          "monthly": 44,
+          "cycles": {
+            "季付": 118,
+            "年付": 422
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "瞬移 Teleport",
+          "trafficGB": 600,
+          "monthly": 84,
+          "cycles": {
+            "季付": 226,
+            "年付": 806
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "跃迁 Warp",
+          "trafficGB": 1000,
+          "monthly": 134,
+          "cycles": {
+            "季付": 369,
+            "年付": 1315
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        }
+      ],
+      "yearlyPacks": [
+        {
+          "name": "闪跃年付版",
+          "trafficGB": 60,
+          "yearly": 96
+        }
+      ],
+      "discount": null,
+      "starterPack": null,
+      "regularFrom": {
+        "name": "闪动 Flicker",
+        "trafficGB": 150,
+        "monthly": 24,
+        "cycles": {
+          "季付": 64,
+          "年付": 230
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      },
+      "promo": null,
+      "entry": {
+        "name": "闪动 Flicker",
+        "trafficGB": 150,
+        "monthly": 24,
+        "cycles": {
+          "季付": 64,
+          "年付": 230
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      }
+    },
+    "Sogo云": {
+      "name": "Sogo云",
+      "enName": "SOGO Cloud",
+      "title": "Sogo云机场测评：IEPL 专线月付 ¥25 起，4 档不限时流量包",
+      "link": "https://wzjc.sogoyunaff.cc/#/?code=NVvbkIIM",
+      "officialUrl": null,
+      "checkedDate": "2026-12-09",
+      "updatedDate": "2026-12-14",
+      "basis": "站长核实数据",
+      "source": "机场资料库_34家_全部已核实_2026-12-19.md（Sogo云 章节）",
+      "lineType": "IEPL 专线 + 三网 BGP 优化",
+      "regions": "香港、台湾、日本、新加坡、美国，共 5 个地区，55 个节点",
+      "devices": "不限同时在线设备数",
+      "refund": "不支持退款",
+      "payment": "支付宝、微信、USDT",
+      "trial": "无免费试用",
+      "plans": [
+        {
+          "name": "基础版",
+          "trafficGB": 150,
+          "monthly": 25,
+          "cycles": {
+            "季付": 65,
+            "半年付": 120,
+            "年付": 250
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "优选版",
+          "trafficGB": 350,
+          "monthly": 45,
+          "cycles": {
+            "季付": 125,
+            "半年付": 245,
+            "年付": 485
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "强化版",
+          "trafficGB": 550,
+          "monthly": 80,
+          "cycles": {
+            "季付": 230,
+            "半年付": 450,
+            "年付": 850
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "顶配版",
+          "trafficGB": 1100,
+          "monthly": 150,
+          "cycles": {
+            "季付": 440,
+            "半年付": 870,
+            "年付": 1750
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        }
+      ],
+      "yearlyPacks": [
+        {
+          "name": "小包·年付版",
+          "trafficGB": 60,
+          "yearly": 98
+        }
+      ],
+      "discount": null,
+      "starterPack": null,
+      "regularFrom": {
+        "name": "基础版",
+        "trafficGB": 150,
+        "monthly": 25,
+        "cycles": {
+          "季付": 65,
+          "半年付": 120,
+          "年付": 250
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      },
+      "promo": null,
+      "entry": {
+        "name": "基础版",
+        "trafficGB": 150,
+        "monthly": 25,
+        "cycles": {
+          "季付": 65,
+          "半年付": 120,
+          "年付": 250
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      }
+    },
+    "星岛梦": {
+      "name": "星岛梦",
+      "enName": "StarDream",
+      "title": "星岛梦（StarDream）机场测评：月付 ¥25 起，永久不限时流量包",
+      "link": "https://vip05.xdmaffvip.com/#/?code=hwCvKvoe",
+      "officialUrl": null,
+      "checkedDate": "2026-12-09",
+      "updatedDate": "2026-12-14",
+      "basis": "站长核实数据",
+      "source": "机场资料库_34家_全部已核实_2026-12-19.md（星岛梦 章节）",
+      "lineType": "IEPL / IPLC 专线",
+      "regions": "香港、台湾、日本、新加坡、美国，共 5 个地区，50+ 个节点",
+      "devices": "不限设备，电脑、手机、路由器可同时在线",
+      "refund": "按订单及套餐条款执行，无固定无理由退款承诺",
+      "payment": "支付宝、微信、USDT",
+      "trial": "需联系客服询问能否试用",
+      "plans": [
+        {
+          "name": "超量150G",
+          "trafficGB": 150,
+          "monthly": 25,
+          "cycles": {
+            "季付": 75,
+            "半年付": 135,
+            "年付": 240
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "进阶300G",
+          "trafficGB": 300,
+          "monthly": 50,
+          "cycles": {
+            "季付": 145,
+            "半年付": 270,
+            "年付": 480
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "闪光500G",
+          "trafficGB": 500,
+          "monthly": 70,
+          "cycles": {
+            "季付": 195,
+            "半年付": 385,
+            "年付": 699
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "旗舰1T版",
+          "trafficGB": 1000,
+          "monthly": 130,
+          "cycles": {
+            "季付": 370,
+            "半年付": 699,
+            "年付": 1249
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        }
+      ],
+      "yearlyPacks": [
+        {
+          "name": "贴心小包（全 IPLC 专线）",
+          "trafficGB": 60,
+          "yearly": 96
+        }
+      ],
+      "discount": "两年付 7 折、三年付 6 折，长期有效",
+      "starterPack": null,
+      "regularFrom": {
+        "name": "超量150G",
+        "trafficGB": 150,
+        "monthly": 25,
+        "cycles": {
+          "季付": 75,
+          "半年付": 135,
+          "年付": 240
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      },
+      "promo": null,
+      "entry": {
+        "name": "超量150G",
+        "trafficGB": 150,
+        "monthly": 25,
+        "cycles": {
+          "季付": 75,
+          "半年付": 135,
+          "年付": 240
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      }
+    },
+    "光速云": {
+      "name": "光速云",
+      "enName": "LightSpeed",
+      "title": "光速云（LightSpeed）机场测评：IEPL 专线月付 ¥25 起，美国家宽 IP 定制",
+      "link": "https://eszqd.guangzssytt.cyou/#/?code=nnRRD56A",
+      "officialUrl": null,
+      "checkedDate": "2026-12-09",
+      "updatedDate": "2026-12-14",
+      "basis": "站长核实数据",
+      "source": "机场资料库_34家_全部已核实_2026-12-19.md（光速云 章节）",
+      "lineType": "周期套餐与 147 永久套餐为全 IEPL 专线，轻量B版为全 IPLC 专线，定制套餐为全 IPLC 专线接入",
+      "regions": "香港、台湾、日本、新加坡、美国、马来西亚、英国、法国、德国、土耳其、泰国、巴西等，共 60+ 个节点",
+      "devices": "不限设备，电脑、手机、路由器可同时在线",
+      "refund": "特殊商品不支持退款",
+      "payment": "支付宝、微信、USDT",
+      "trial": "无免费试用",
+      "plans": [
+        {
+          "name": "极速A版",
+          "trafficGB": 168,
+          "monthly": 25,
+          "cycles": {
+            "季付": 74,
+            "半年付": 94,
+            "年付": 179
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "流光C版",
+          "trafficGB": 268,
+          "monthly": 34,
+          "cycles": {
+            "季付": 96,
+            "半年付": 147,
+            "年付": 249
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "量子B版",
+          "trafficGB": 568,
+          "monthly": 68,
+          "cycles": {
+            "季付": 198,
+            "半年付": 375,
+            "年付": 667
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "无界A版",
+          "trafficGB": 938,
+          "monthly": 138,
+          "cycles": {
+            "季付": 398,
+            "半年付": 567,
+            "年付": 998
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        }
+      ],
+      "yearlyPacks": [
+        {
+          "name": "轻量B版（全 IPLC 专线）",
+          "trafficGB": 69,
+          "yearly": 99
+        }
+      ],
+      "discount": null,
+      "starterPack": null,
+      "regularFrom": {
+        "name": "极速A版",
+        "trafficGB": 168,
+        "monthly": 25,
+        "cycles": {
+          "季付": 74,
+          "半年付": 94,
+          "年付": 179
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      },
+      "promo": null,
+      "entry": {
+        "name": "极速A版",
+        "trafficGB": 168,
+        "monthly": 25,
+        "cycles": {
+          "季付": 74,
+          "半年付": 94,
+          "年付": 179
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      }
+    },
+    "U1S1": {
+      "name": "U1S1",
+      "enName": "U1S1",
+      "title": "U1S1（有一说一）机场测评：月付 ¥20 起，最高每月 1500 GB",
+      "link": "https://pkdj7.vipaff.cc/#/?code=YChFoeTg",
+      "officialUrl": null,
+      "checkedDate": "2026-12-09",
+      "updatedDate": "2026-12-14",
+      "basis": "站长核实数据",
+      "source": "机场资料库_34家_全部已核实_2026-12-19.md（U1S1 章节）",
+      "lineType": "BGP 三网智能优化 + IEPL 专线出口",
+      "regions": "香港、台湾、日本、新加坡、美国、马来西亚、俄罗斯，共 7 个地区，66 个节点",
+      "devices": "不限同时在线设备数",
+      "refund": "需通过工单咨询",
+      "payment": "支付宝、微信、USDT",
+      "trial": "建议先联系客服，再购买小额套餐试用",
+      "plans": [
+        {
+          "name": "普通人真够了包",
+          "trafficGB": 120,
+          "monthly": 20,
+          "cycles": {
+            "季付": 54,
+            "半年付": 102,
+            "年付": 192
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "你以为用不到包",
+          "trafficGB": 300,
+          "monthly": 40,
+          "cycles": {
+            "季付": 108,
+            "半年付": 204,
+            "年付": 384
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "瘾大就拉满包",
+          "trafficGB": 700,
+          "monthly": 100,
+          "cycles": {
+            "季付": 270,
+            "半年付": 510,
+            "年付": 960
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "我全都要包",
+          "trafficGB": 1500,
+          "monthly": 180,
+          "cycles": {
+            "季付": 486,
+            "半年付": 918,
+            "年付": 1728
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        }
+      ],
+      "yearlyPacks": [
+        {
+          "name": "就是好用包",
+          "trafficGB": 60,
+          "yearly": 96
+        }
+      ],
+      "discount": "季付 9 折、半年付 85 折、年付 8 折",
+      "starterPack": null,
+      "regularFrom": {
+        "name": "普通人真够了包",
+        "trafficGB": 120,
+        "monthly": 20,
+        "cycles": {
+          "季付": 54,
+          "半年付": 102,
+          "年付": 192
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      },
+      "promo": null,
+      "entry": {
+        "name": "普通人真够了包",
+        "trafficGB": 120,
+        "monthly": 20,
+        "cycles": {
+          "季付": 54,
+          "半年付": 102,
+          "年付": 192
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      }
+    },
+    "神行云": {
+      "name": "神行云",
+      "enName": "ShenXing（ShenXingYun）",
+      "title": "神行云机场测评：IPLC 专线，月付 ¥19.88 起",
+      "link": "https://a01vipaff.shenxingaff.com/#/?code=jPcNagIs",
+      "officialUrl": null,
+      "checkedDate": "2026-12-09",
+      "updatedDate": "2026-12-14",
+      "basis": "品牌资料表与官网套餐页截图",
+      "source": "机场资料库_34家_全部已核实_2026-12-19.md（神行云 章节）",
+      "lineType": "IPLC 专线",
+      "regions": "香港、台湾、日本、新加坡、美国，共 5 个地区，50+ 个节点",
+      "devices": "全部套餐不限设备",
+      "refund": "退款条款未公开",
+      "payment": "支付宝、微信支付、USDT",
+      "trial": "不提供免费试用，可购买 ¥19.88/月、100 GB 的性价比包付费体验",
+      "plans": [
+        {
+          "name": "神行·性价比包",
+          "trafficGB": 100,
+          "monthly": 19.88,
+          "cycles": {
+            "季付": 53.88,
+            "半年付": 101.88,
+            "年付": 190.88
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "神行·基础包",
+          "trafficGB": 150,
+          "monthly": 24.88,
+          "cycles": {
+            "季付": 67.88,
+            "半年付": 126.88,
+            "年付": 238.88
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "神行·进阶包",
+          "trafficGB": 300,
+          "monthly": 38.88,
+          "cycles": {
+            "季付": 104.88,
+            "半年付": 198.88,
+            "年付": 373.88
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "神行·尊享包",
+          "trafficGB": 666,
+          "monthly": 68.88,
+          "cycles": {
+            "季付": 185.88,
+            "半年付": 351.88,
+            "年付": 661.88
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        }
+      ],
+      "yearlyPacks": [
+        {
+          "name": "神行·年付特惠版",
+          "trafficGB": 60,
+          "yearly": 96
+        }
+      ],
+      "discount": "神行·年付特惠版：60 GB/月，¥96/年（折合 ¥8/月；不参与 7 折优惠）",
+      "starterPack": null,
+      "regularFrom": {
+        "name": "神行·性价比包",
+        "trafficGB": 100,
+        "monthly": 19.88,
+        "cycles": {
+          "季付": 53.88,
+          "半年付": 101.88,
+          "年付": 190.88
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      },
+      "promo": null,
+      "entry": {
+        "name": "神行·性价比包",
+        "trafficGB": 100,
+        "monthly": 19.88,
+        "cycles": {
+          "季付": 53.88,
+          "半年付": 101.88,
+          "年付": 190.88
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      }
+    },
+    "可信云": {
+      "name": "可信云",
+      "enName": "Kosing Cloud",
+      "title": "可信云机场测评：IEPL 专线，最低月付 ¥15",
+      "link": "https://work.kosingaff.com/#/?code=Ho0l8Dcm",
+      "officialUrl": null,
+      "checkedDate": "2026-12-09",
+      "updatedDate": "2026-12-14",
+      "basis": "品牌资料表",
+      "source": "机场资料库_34家_全部已核实_2026-12-19.md（可信云 章节）",
+      "lineType": "全 IEPL 专线",
+      "regions": "香港、台湾、日本、新加坡、美国、韩国，另有东南亚、印度、欧美，共 60+ 个节点",
+      "devices": "不限同时在线设备数",
+      "refund": "需联系客服申请，具体退款条件以官方答复为准",
+      "payment": "支付宝、USDT；微信支付是否可用请咨询客服",
+      "trial": "无公开免费试用，¥15/月、60 GB 的月付小包可作为付费体验",
+      "plans": [
+        {
+          "name": "基础版 Basic",
+          "trafficGB": 150,
+          "monthly": 25,
+          "cycles": {
+            "季付": 71.25,
+            "半年付": 135,
+            "年付": 255
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "标准版 Standard",
+          "trafficGB": 300,
+          "monthly": 50,
+          "cycles": {
+            "季付": 142.5,
+            "半年付": 270,
+            "年付": 510
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "专业版 Pro",
+          "trafficGB": 600,
+          "monthly": 100,
+          "cycles": {
+            "季付": 285,
+            "半年付": 540,
+            "年付": 1020
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "旗舰版 Ultimate",
+          "trafficGB": 1200,
+          "monthly": 200,
+          "cycles": {
+            "季付": 570,
+            "半年付": 1080,
+            "年付": 2040
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "月付小包",
+          "trafficGB": 60,
+          "monthly": 15,
+          "cycles": {},
+          "isStarterPack": true,
+          "isPromo": false,
+          "note": null
+        }
+      ],
+      "yearlyPacks": [
+        {
+          "name": "年费小礼包",
+          "trafficGB": 60,
+          "yearly": 96
+        }
+      ],
+      "discount": "季付 95 折、半年付 9 折、年付 85 折、两年付 8 折、三年付 7 折",
+      "starterPack": {
+        "name": "月付小包",
+        "trafficGB": 60,
+        "monthly": 15,
+        "cycles": {},
+        "isStarterPack": true,
+        "isPromo": false,
+        "note": null
+      },
+      "regularFrom": {
+        "name": "基础版 Basic",
+        "trafficGB": 150,
+        "monthly": 25,
+        "cycles": {
+          "季付": 71.25,
+          "半年付": 135,
+          "年付": 255
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      },
+      "promo": null,
+      "entry": {
+        "name": "月付小包",
+        "trafficGB": 60,
+        "monthly": 15,
+        "cycles": {},
+        "isStarterPack": true,
+        "isPromo": false,
+        "note": null
+      }
+    },
+    "快狸": {
+      "name": "快狸",
+      "enName": "KuaiLi",
+      "title": "快狸（KuaiLi）机场测评：IEPL 专线，最低月付 ¥15",
+      "link": "https://work.kuailicloud.cc/#/?code=Tmt2KQBn",
+      "officialUrl": null,
+      "checkedDate": "2026-12-09",
+      "updatedDate": "2026-12-14",
+      "basis": "品牌资料表",
+      "source": "机场资料库_34家_全部已核实_2026-12-19.md（快狸 章节）",
+      "lineType": "全 IEPL 专线",
+      "regions": "香港、台湾、日本、新加坡、美国、马来西亚、英国、法国、德国、土耳其、泰国、巴西等，共 50+ 个节点",
+      "devices": "不限设备（电脑、手机可同时在线）",
+      "refund": "可提交工单咨询退款，具体条件以官方服务条款为准",
+      "payment": "支付宝、USDT（TRC20）、微信支付",
+      "trial": "暂无公开免费试用，可购买 ¥15/月、50 GB 的月狸月付小套餐体验",
+      "plans": [
+        {
+          "name": "小狸基础版",
+          "trafficGB": 100,
+          "monthly": 22,
+          "cycles": {
+            "季付": 62,
+            "半年付": 125,
+            "年付": 255
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "灵狸标准版",
+          "trafficGB": 250,
+          "monthly": 35,
+          "cycles": {
+            "季付": 103,
+            "半年付": 208,
+            "年付": 415
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "夜狸强化版",
+          "trafficGB": 500,
+          "monthly": 95,
+          "cycles": {
+            "季付": 290,
+            "半年付": 545,
+            "年付": 1025
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "天狸顶配版",
+          "trafficGB": 1000,
+          "monthly": 180,
+          "cycles": {
+            "季付": 535,
+            "半年付": 1060,
+            "年付": 2140
+          },
+          "isStarterPack": false,
+          "isPromo": false,
+          "note": null
+        },
+        {
+          "name": "月狸月付小套餐",
+          "trafficGB": 50,
+          "monthly": 15,
+          "cycles": {},
+          "isStarterPack": true,
+          "isPromo": false,
+          "note": null
+        }
+      ],
+      "yearlyPacks": [
+        {
+          "name": "森狸年付小套餐",
+          "trafficGB": 30,
+          "yearly": 120
+        }
+      ],
+      "discount": null,
+      "starterPack": {
+        "name": "月狸月付小套餐",
+        "trafficGB": 50,
+        "monthly": 15,
+        "cycles": {},
+        "isStarterPack": true,
+        "isPromo": false,
+        "note": null
+      },
+      "regularFrom": {
+        "name": "小狸基础版",
+        "trafficGB": 100,
+        "monthly": 22,
+        "cycles": {
+          "季付": 62,
+          "半年付": 125,
+          "年付": 255
+        },
+        "isStarterPack": false,
+        "isPromo": false,
+        "note": null
+      },
+      "promo": null,
+      "entry": {
+        "name": "月狸月付小套餐",
+        "trafficGB": 50,
+        "monthly": 15,
+        "cycles": {},
+        "isStarterPack": true,
+        "isPromo": false,
+        "note": null
+      }
+    }
+  },
+  "databaseLowestMonthly": [
+    {
+      "brand": "环球云",
+      "plan": "环球微享",
+      "trafficGB": 70,
+      "monthly": 12
+    },
+    {
+      "brand": "唯兔云",
+      "plan": "节假日限时",
+      "trafficGB": 100,
+      "monthly": 14.9
+    },
+    {
+      "brand": "边缘节点",
+      "plan": "限时体验月付小包",
+      "trafficGB": 50,
+      "monthly": 15
+    },
+    {
+      "brand": "可信云",
+      "plan": "月付小包",
+      "trafficGB": 60,
+      "monthly": 15
+    },
+    {
+      "brand": "速界",
+      "plan": "单月试用",
+      "trafficGB": 50,
+      "monthly": 15
+    }
+  ],
+  "warnings": []
+}

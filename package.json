@@ -1,0 +1,19 @@
+{
+  "name": "jkjichang-blog",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "JK机场（jkjichang.blog）：2026—2027 机场推荐轻量站（零依赖 Node 静态站点生成器）",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "prices": "node scripts/sync-prices.mjs",
+    "images": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/images.ps1",
+    "build": "node scripts/sync-prices.mjs && node scripts/sync-monitor.mjs && node scripts/build.mjs && node scripts/test-monitor.mjs && node scripts/audit.mjs",
+    "audit": "node scripts/audit.mjs",
+    "serve": "node scripts/serve.mjs 4390",
+    "monitor:test": "node scripts/test-monitor.mjs",
+    "monitor:local": "node scripts/monitor-local.mjs",
+    "worker:deploy": "cd worker && npx wrangler deploy",
+    "indexnow": "node scripts/indexnow.mjs"
+  }
+}

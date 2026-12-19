@@ -1,0 +1,201 @@
+{
+  "generatedFrom": "机场资料库_34家_全部已核实_2026-12-19.md",
+  "config": {
+    "intervalMinutes": 10,
+    "staleMinutes": 30,
+    "slowMs": 2000,
+    "timeoutMs": 10000,
+    "maxRedirects": 5
+  },
+  "targets": [
+    {
+      "id": "lingdongyun",
+      "brand": "灵动云",
+      "display": "灵动云",
+      "monitorUrl": null,
+      "allowHosts": [],
+      "urlSource": null,
+      "pendingReason": "资料库中没有已核实的官网地址"
+    },
+    {
+      "id": "twilight",
+      "brand": "暮光加速",
+      "display": "暮光加速",
+      "monitorUrl": null,
+      "allowHosts": [],
+      "urlSource": null,
+      "pendingReason": "资料库中没有已核实的官网地址"
+    },
+    {
+      "id": "weifeng",
+      "brand": "微风网络",
+      "display": "微风网络",
+      "monitorUrl": null,
+      "allowHosts": [],
+      "urlSource": null,
+      "pendingReason": "资料库中没有已核实的官网地址"
+    },
+    {
+      "id": "feimao",
+      "brand": "飞猫云",
+      "display": "飞猫云",
+      "monitorUrl": null,
+      "allowHosts": [],
+      "urlSource": null,
+      "pendingReason": "资料库中没有已核实的官网地址"
+    },
+    {
+      "id": "dalaoyun",
+      "brand": "大佬云",
+      "display": "大佬云",
+      "monitorUrl": null,
+      "allowHosts": [],
+      "urlSource": null,
+      "pendingReason": "资料库中没有已核实的官网地址"
+    },
+    {
+      "id": "flyv",
+      "brand": "飞V",
+      "display": "FLYV（飞V）",
+      "monitorUrl": "https://flyv.site/",
+      "allowHosts": [],
+      "urlSource": "资料库“官网”字段",
+      "pendingReason": null
+    },
+    {
+      "id": "wavenet",
+      "brand": "浪网",
+      "display": "浪网",
+      "monitorUrl": null,
+      "allowHosts": [],
+      "urlSource": null,
+      "pendingReason": "资料库中没有已核实的官网地址"
+    },
+    {
+      "id": "invisible",
+      "brand": "隐形人",
+      "display": "隐形人",
+      "monitorUrl": null,
+      "allowHosts": [],
+      "urlSource": null,
+      "pendingReason": "资料库中没有已核实的官网地址"
+    },
+    {
+      "id": "laddercloud",
+      "brand": "梯子云",
+      "display": "梯子云",
+      "monitorUrl": null,
+      "allowHosts": [],
+      "urlSource": null,
+      "pendingReason": "资料库中没有已核实的官网地址"
+    },
+    {
+      "id": "wuyou",
+      "brand": "无忧连接",
+      "display": "无忧连接",
+      "monitorUrl": null,
+      "allowHosts": [],
+      "urlSource": null,
+      "pendingReason": "资料库中没有已核实的官网地址"
+    },
+    {
+      "id": "firefly",
+      "brand": "Firefly",
+      "display": "Firefly",
+      "monitorUrl": null,
+      "allowHosts": [],
+      "urlSource": null,
+      "pendingReason": "资料库中没有已核实的官网地址"
+    },
+    {
+      "id": "quanqiuyun",
+      "brand": "全球云",
+      "display": "全球云",
+      "monitorUrl": null,
+      "allowHosts": [],
+      "urlSource": null,
+      "pendingReason": "资料库中没有已核实的官网地址"
+    },
+    {
+      "id": "weituyun",
+      "brand": "唯兔云",
+      "display": "唯兔云",
+      "monitorUrl": null,
+      "allowHosts": [],
+      "urlSource": null,
+      "pendingReason": "资料库中没有已核实的官网地址"
+    },
+    {
+      "id": "lingmao",
+      "brand": "灵猫网络",
+      "display": "灵猫网络",
+      "monitorUrl": null,
+      "allowHosts": [],
+      "urlSource": null,
+      "pendingReason": "资料库中没有已核实的官网地址"
+    },
+    {
+      "id": "kuajieyun",
+      "brand": "跨界云",
+      "display": "跨界云",
+      "monitorUrl": null,
+      "allowHosts": [],
+      "urlSource": null,
+      "pendingReason": "资料库中没有已核实的官网地址"
+    },
+    {
+      "id": "flashleap",
+      "brand": "闪跃",
+      "display": "闪跃",
+      "monitorUrl": null,
+      "allowHosts": [],
+      "urlSource": null,
+      "pendingReason": "资料库中没有已核实的官网地址"
+    },
+    {
+      "id": "sogoyun",
+      "brand": "Sogo云",
+      "display": "Sogo云",
+      "monitorUrl": null,
+      "allowHosts": [],
+      "urlSource": null,
+      "pendingReason": "资料库中没有已核实的官网地址"
+    },
+    {
+      "id": "stardream",
+      "brand": "星岛梦",
+      "display": "星岛梦",
+      "monitorUrl": null,
+      "allowHosts": [],
+      "urlSource": null,
+      "pendingReason": "资料库中没有已核实的官网地址"
+    },
+    {
+      "id": "lightspeed",
+      "brand": "光速云",
+      "display": "光速云",
+      "monitorUrl": null,
+      "allowHosts": [],
+      "urlSource": null,
+      "pendingReason": "资料库中没有已核实的官网地址"
+    },
+    {
+      "id": "u1s1",
+      "brand": "U1S1",
+      "display": "U1S1",
+      "monitorUrl": null,
+      "allowHosts": [],
+      "urlSource": null,
+      "pendingReason": "资料库中没有已核实的官网地址"
+    },
+    {
+      "id": "shenxingyun",
+      "brand": "神行云",
+      "display": "神行云",
+      "monitorUrl": null,
+      "allowHosts": [],
+      "urlSource": null,
+      "pendingReason": "资料库中没有已核实的官网地址"
+    }
+  ]
+}

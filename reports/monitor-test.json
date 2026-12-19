@@ -1,0 +1,219 @@
+{
+  "ranAt": "2026-12-19T15:21:15.796Z",
+  "passed": 53,
+  "total": 53,
+  "results": [
+    {
+      "name": "200 且 300 ms → 正常访问",
+      "pass": true
+    },
+    {
+      "name": "200 且 2500 ms → 响应较慢",
+      "pass": true
+    },
+    {
+      "name": "200 且正好 2000 ms → 正常访问",
+      "pass": true
+    },
+    {
+      "name": "HTTP 401 → 访问受限（不判为失效）",
+      "pass": true
+    },
+    {
+      "name": "HTTP 403 → 访问受限（不判为失效）",
+      "pass": true
+    },
+    {
+      "name": "HTTP 429 → 访问受限（不判为失效）",
+      "pass": true
+    },
+    {
+      "name": "403 + Cloudflare 验证页 → 需要验证",
+      "pass": true
+    },
+    {
+      "name": "503 + 验证页 → 需要验证",
+      "pass": true
+    },
+    {
+      "name": "200 + cf-mitigated: challenge → 需要验证",
+      "pass": true
+    },
+    {
+      "name": "HTTP 404 → 访问异常",
+      "pass": true
+    },
+    {
+      "name": "HTTP 410 → 访问异常",
+      "pass": true
+    },
+    {
+      "name": "HTTP 400 → 访问异常",
+      "pass": true
+    },
+    {
+      "name": "HTTP 500 → 服务器异常",
+      "pass": true
+    },
+    {
+      "name": "HTTP 502 → 服务器异常",
+      "pass": true
+    },
+    {
+      "name": "HTTP 503 → 服务器异常",
+      "pass": true
+    },
+    {
+      "name": "HTTP 504 → 服务器异常",
+      "pass": true
+    },
+    {
+      "name": "HTTP 526 → 证书异常",
+      "pass": true
+    },
+    {
+      "name": "同域名重定向后 200 → 正常访问，耗时含重定向",
+      "pass": true
+    },
+    {
+      "name": "跳到同站子域名 → 允许",
+      "pass": true
+    },
+    {
+      "name": "重定向循环 → 访问异常",
+      "pass": true
+    },
+    {
+      "name": "超过 5 次重定向 → 访问异常",
+      "pass": true
+    },
+    {
+      "name": "跳到其他域名 → 跳转待核实",
+      "pass": true
+    },
+    {
+      "name": "跳到 HTTP → 跳转待核实",
+      "pass": true
+    },
+    {
+      "name": "跳到云元数据地址 → 跳转待核实，且不发出请求",
+      "pass": true
+    },
+    {
+      "name": "跳到 localhost → 跳转待核实",
+      "pass": true
+    },
+    {
+      "name": "DNS 失败（ENOTFOUND）→ 解析失败",
+      "pass": true
+    },
+    {
+      "name": "证书过期 → 证书异常",
+      "pass": true
+    },
+    {
+      "name": "连接被拒 → 访问异常",
+      "pass": true
+    },
+    {
+      "name": "超过总超时 → 连接超时",
+      "pass": true
+    },
+    {
+      "name": "DoH 返回 NXDOMAIN → 解析失败",
+      "pass": true
+    },
+    {
+      "name": "解析到内网地址 → 地址待核实，不发请求",
+      "pass": true
+    },
+    {
+      "name": "DoH 查询失败 → 继续检测",
+      "pass": true
+    },
+    {
+      "name": "缺少检测地址 → 地址待核实",
+      "pass": true
+    },
+    {
+      "name": "配额用完 → 暂无数据并标记 skipped",
+      "pass": true
+    },
+    {
+      "name": "检测时间来自检测时钟",
+      "pass": true
+    },
+    {
+      "name": "检测地址校验 https://flyv.site → 允许",
+      "pass": true
+    },
+    {
+      "name": "检测地址校验 https://www.example.com/ → 允许",
+      "pass": true
+    },
+    {
+      "name": "检测地址校验 http://flyv.site/ → 拒绝",
+      "pass": true
+    },
+    {
+      "name": "检测地址校验 https://flyv.site/#/?code=abc → 拒绝",
+      "pass": true
+    },
+    {
+      "name": "检测地址校验 https://flyv.site/?code=abc → 拒绝",
+      "pass": true
+    },
+    {
+      "name": "检测地址校验 https://localhost/ → 拒绝",
+      "pass": true
+    },
+    {
+      "name": "检测地址校验 https://127.0.0.1/ → 拒绝",
+      "pass": true
+    },
+    {
+      "name": "检测地址校验 https://169.254.169.254/ → 拒绝",
+      "pass": true
+    },
+    {
+      "name": "检测地址校验 https://0x7f.1/ → 拒绝",
+      "pass": true
+    },
+    {
+      "name": "检测地址校验 https://[::1]/ → 拒绝",
+      "pass": true
+    },
+    {
+      "name": "检测地址校验 https://10.1.2.3/ → 拒绝",
+      "pass": true
+    },
+    {
+      "name": "检测地址校验 https://intranet.corp/ → 拒绝",
+      "pass": true
+    },
+    {
+      "name": "检测地址校验 https://metadata.google.internal/ → 拒绝",
+      "pass": true
+    },
+    {
+      "name": "检测地址校验 https://user:pw@flyv.site/ → 拒绝",
+      "pass": true
+    },
+    {
+      "name": "检测地址校验 https://flyv.site:8443/ → 拒绝",
+      "pass": true
+    },
+    {
+      "name": "检测地址校验 https://2130706433/ → 拒绝",
+      "pass": true
+    },
+    {
+      "name": "isBlockedHostname 拒绝 IP 字面量",
+      "pass": true
+    },
+    {
+      "name": "检测与前端代码不含 Math.random",
+      "pass": true
+    }
+  ]
+}

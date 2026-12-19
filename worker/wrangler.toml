@@ -1,0 +1,27 @@
+# JK机场 官网响应状态监测 Worker（部署说明见 worker/README.md）
+name = "jkjichang-website-status"
+main = "src/index.mjs"
+compatibility_date = "2026-12-01"
+
+# 检测周期：默认每 10 分钟。修改时同步修改 site.config.mjs 的 websiteStatus.intervalMinutes 并重新构建。
+[triggers]
+crons = ["*/10 * * * *"]
+
+# 检测结果存储。先运行：npx wrangler kv namespace create STATUS_KV，把返回的 id 填到下面
+[[kv_namespaces]]
+binding = "STATUS_KV"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+# 与网站同域，前端请求 /api/website-status 不涉及跨域（jkjichang.blog 需在 Cloudflare 托管 DNS）
+routes = [
+  { pattern = "jkjichang.blog/api/website-status*", zone_name = "jkjichang.blog" }
+]
+
+[vars]
+ALLOWED_ORIGIN = "https://jkjichang.blog"
+# 每次 Cron 调用可用的子请求数（含 DNS 预检查）。Workers 免费版上限 50，留 5 个余量；付费版可调高到 200 以上
+SUBREQUEST_BUDGET = "45"
+# 同时检测的品牌数（Workers 每次调用最多 6 个并发连接）
+CONCURRENCY = "4"
+# DNS over HTTPS 预检查：识别 NXDOMAIN 与解析到内网地址的情况。设为 "false" 可节省子请求
+DNS_CHECK = "true"
