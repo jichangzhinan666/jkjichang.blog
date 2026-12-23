@@ -149,7 +149,7 @@ const mcheck = (name, status, detail) => mon.push({ name, status, detail }); // 
   const targets = JSON.parse(fs.readFileSync(path.join(ROOT, 'worker', 'src', 'targets.json'), 'utf8')).targets;
   const unit = fs.existsSync(path.join(ROOT, 'reports', 'monitor-test.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'reports', 'monitor-test.json'), 'utf8')) : null;
   const unitOk = name => unit?.results.filter(r => name.test(r.name)).every(r => r.pass) && unit.results.some(r => name.test(r.name));
-  const rows = [...sec.matchAll(/<tr data-id="([^"]+)" data-state="([^"]+)">([\s\S]*?)<\/tr>/g)].map(m => ({ id: m[1], state: m[2], html: m[3] }));
+  const rows = [...sec.matchAll(/<tr data-id="([^"]+)" data-state="([^"]+)"(?: data-verified="1")?>([\s\S]*?)<\/tr>/g)].map(m => ({ id: m[1], state: m[2], html: m[3] }));
   const slugs = cfg.recommendBrands.map(n => cfg.brandMeta[n]?.slug || n);
   const heads = (sec.match(/<thead>([\s\S]*?)<\/thead>/) || ['', ''])[1].replace(/<small>[\s\S]*?<\/small>/g, '').replace(/<[^>]+>/g, '|').split('|').map(s => s.trim()).filter(Boolean);
   const wantHeads = ['机场品牌', '官网响应状态', '响应时间', 'HTTP 状态码', '最近检测时间', '官网入口'];
@@ -164,9 +164,23 @@ const mcheck = (name, status, detail) => mon.push({ name, status, detail }); // 
     return !link || !h.includes(`href="${link}" target="_blank" rel="sponsored nofollow noopener noreferrer"`) || !h.includes('访问官网 ↗');
   });
   mcheck('官网推广链接保持不变', badAff.length ? 'fail' : 'pass', badAff.length ? `异常：${badAff.join('、')}` : '「访问官网 ↗」使用资料库原推广链接（含推广参数），target="_blank"，rel="sponsored nofollow noopener noreferrer"');
-  const mixed = targets.filter(t => t.monitorUrl && (/[?#]|code=/.test(t.monitorUrl) || new URL(t.monitorUrl).hostname === new URL(prices.brands[t.brand].link).hostname));
-  mcheck('官网检测地址与推广地址分离', mixed.length ? 'fail' : 'pass', mixed.length ? `异常：${mixed.map(t => t.brand).join('、')}` : `检测地址 ${targets.filter(t => t.monitorUrl).length} 个（${targets.filter(t => t.monitorUrl).map(t => `${t.display} ${t.monitorUrl}，来源：${t.urlSource}`).join('；')}），均不含推广参数且与推广链接域名不同；其余 ${targets.filter(t => !t.monitorUrl).length} 个品牌资料库无已核实官网，显示「地址待核实」`);
-  const local = fs.existsSync(path.join(ROOT, '.monitor-cache', 'website-status.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, '.monitor-cache', 'website-status.json'), 'utf8')) : null;
+  const mixed = targets.filter(t => t.monitorUrl && (/[?#]|code=/.test(t.monitorUrl) || t.monitorUrl === prices.brands[t.brand].link));
+  mcheck('官网检测地址与推广地址分离', mixed.length ? 'fail' : 'pass', mixed.length ? `异常：${mixed.map(t => t.brand).join('、')}` : `检测地址 ${targets.filter(t => t.monitorUrl).length} 个（${targets.filter(t => t.monitorUrl).map(t => `${t.display} ${t.monitorUrl}`).join('；')}），均为官网或已核实入口的首页，不含推广参数；没有检测地址的品牌 ${targets.filter(t => !t.monitorUrl).length} 个`);
+  const snapFile = path.join(ROOT, 'data', 'website-status.json');
+  const snap = fs.existsSync(snapFile) ? JSON.parse(fs.readFileSync(snapFile, 'utf8')) : null;
+  const snapById = Object.fromEntries((snap?.results || []).filter(r => r.checkedAt).map(r => [r.id, r]));
+  const cell = (h, c) => (h.match(new RegExp(`<td class="[^"]*\\b${c}"[^>]*>([^<]*)</td>`)) || [])[1];
+  const bj = iso => new Date(Date.parse(iso) + 8 * 3600e3).toISOString().slice(0, 19).replace('T', ' ');
+  const badSnap = rows.filter(r => {
+    const s = snapById[r.id];
+    const lb = (r.html.match(/ws-lb">([^<]*)</) || [])[1];
+    if (!s) return r.state !== 'nodata' || cell(r.html, 'ws-ms') !== '—' || cell(r.html, 'ws-code') !== '—' || cell(r.html, 'ws-time') !== '—';
+    return r.state !== s.state || lb !== s.label || cell(r.html, 'ws-ms') !== (s.ms == null ? '—' : `${s.ms} ms`) || cell(r.html, 'ws-code') !== (s.code == null ? '—' : String(s.code)) || cell(r.html, 'ws-time') !== bj(s.checkedAt);
+  });
+  mcheck('页面检测结果与实测记录一致', badSnap.length ? 'fail' : 'pass', badSnap.length ? `异常：${badSnap.map(r => r.id).join('、')}` : `${Object.keys(snapById).length} 个品牌的状态、响应时间、状态码、检测时间逐项等于 data/website-status.json（npm run monitor:update 实际访问所得${snap ? `，${snap.generatedAt}` : ''}），页面已注明为单次检测、非实时`);
+  const wrongVer = cfg.recommendBrands.filter((n, i) => !snapById[rows[i]?.id] && /ws-lb">地址已核实</.test(rows[i]?.html || '') !== !!prices.brands[n]?.linkVerified);
+  mcheck('地址核实状态与资料库一致', wrongVer.length ? 'fail' : 'pass', wrongVer.length ? `异常：${wrongVer.join('、')}` : `「地址已核实」${cfg.recommendBrands.filter(n => prices.brands[n]?.linkVerified).length} 个，逐一对应资料库总表“资料核实”栏；不计入「正常访问」`);
+  const local = snap;
   const localReal = local?.results.filter(r => r.code != null);
   mcheck('真实 HTTP 检测功能已实现', fs.existsSync(path.join(ROOT, 'worker', 'src', 'index.mjs')) && unit?.passed === unit?.total ? 'pass' : 'fail', `Worker（Cron + KV）与本地脚本共用 worker/src/checker.mjs：GET 官方首页、逐跳校验重定向、10 秒总超时、HTTPS 证书正常验证。${localReal?.length ? `本地真实检测（${local.generatedAt}）：${localReal.map(r => `${r.brand} HTTP ${r.code} · ${r.ms} ms`).join('；')}。` : '尚未运行本地真实检测。'}线上 Worker 检测：尚未部署，未验证`);
   mcheck('响应时间来源真实', unitOk(/200 且 300 ms|同域名重定向后 200/) ? 'pass' : 'fail', '响应时间 = 第一次发出 HTTP 请求到收到最终响应头的时间差（检测服务器时钟），单元测试已验证含重定向的计时');
@@ -178,8 +192,8 @@ const mcheck = (name, status, detail) => mon.push({ name, status, detail }); // 
   const idx = fs.readFileSync(path.join(ROOT, 'worker', 'src', 'index.mjs'), 'utf8');
   mcheck('缓存逻辑正常', /STATUS_KV\.put/.test(idx) && /caches\.default/.test(idx) && !/searchParams/.test(idx) ? 'pending' : 'fail', '代码已实现：检测结果写入 KV，接口只读 KV 并做 30 秒边缘缓存，忽略查询参数，不提供触发检测的入口；本地预览接口已验证读取缓存。KV 线上读写：尚未部署，未验证');
   mcheck('筛选功能正常', (sec.match(/<button type="button" data-f="/g) || []).length === 6 ? 'pass' : 'fail', '6 个筛选按钮（全部品牌 / 正常访问 / 响应较慢 / 访问受限 / 访问异常 / 暂无数据），浏览器中已点击验证');
-  const initOk = rows.every(r => r.state === 'nodata') && !/ws-lb">(正常访问|响应较慢)/.test(sec) && !/(\d+ ms|HTTP \d{3})<\/td>/.test(sec);
-  mcheck('无随机模拟数据', initOk && unitOk(/Math\.random/) ? 'pass' : 'fail', '源码无 Math.random；静态页面所有品牌初始为「等待检测 / 地址待核实」，不输出任何响应时间、状态码或检测时间');
+  const initOk = badSnap.length === 0;
+  mcheck('无随机模拟数据', initOk && unitOk(/Math\.random/) ? 'pass' : 'fail', '源码无 Math.random；静态页面的响应时间、状态码与检测时间只取自实测记录，没有实测的品牌留空');
   const h2 = (sec.match(/<h2 id="status-table">([^<]*)<\/h2>/) || [])[1];
   mcheck('无过期数据冒充实时数据', h2 === '机场官网响应状态' && /数据已过期/.test(js) && /staleMinutes/.test(js) ? 'pass' : 'fail', '静态标题为「机场官网响应状态」；只有 Worker 结果在 30 分钟内时才显示「实时」标题与自动更新提示；超过 30 分钟保留上次记录并标注「数据已过期」，过期判断使用接口返回的服务器时间');
   mcheck('移动端显示正常', /\.ws-table thead\{display:none\}/.test(sp) ? 'pass' : 'fail', '手机端表格转为品牌状态卡片（品牌、状态、响应时间、检测时间、访问官网按钮）；浏览器 375px 实测无横向溢出');

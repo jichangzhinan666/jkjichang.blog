@@ -19,11 +19,15 @@ for (let i = 1; i < lines.length; i++) {
 }
 sections.forEach((s, i) => { s.end = i + 1 < sections.length ? sections[i + 1].start - 2 : lines.length; s.body = lines.slice(s.start, s.end); });
 
-// 2) 总表中的推广链接
+// 2) 总表中的推广链接与“资料核实”栏
 const indexLinks = {};
+const indexVerified = {};
 for (const l of lines.slice(0, 60)) {
-  const m = l.match(/^\|\s*\d+\s*\|\s*([^|]+?)\s*\|\s*(https?:\/\/\S+?)\s*\|/);
-  if (m) indexLinks[m[1]] = m[2];
+  const m = l.match(/^\|\s*\d+\s*\|\s*([^|]+?)\s*\|\s*(https?:\/\/\S+?)\s*\|\s*([^|]*?)\s*\|/);
+  if (!m) continue;
+  const n = m[1].replace(/（.*$/, '');
+  indexLinks[n] = m[2];
+  indexVerified[n] = m[3] === '已核实';
 }
 
 const num = s => Number(s);
@@ -40,6 +44,8 @@ function parseBrand(name) {
   const updated = verify && verify[1].match(/更新日期：(\d{4}-\d{2}-\d{2})/);
   const basis = verify && verify[1].match(/依据([^，,]+)/);
   const link = (get(/^- 推广链接：(\S+)/) || [])[1] || indexLinks[name] || null;
+  // 官网入口地址是否已核实：以总表“资料核实”栏为准，且页面使用的链接必须与总表一致
+  const linkVerified = !!link && indexVerified[name] === true && link === indexLinks[name];
   const enName = (get(/^- 英文名：(.+)$/) || [])[1] || null;
   // 资料库中明确标注的官方网站（与推广链接分开；多数品牌没有此字段）
   const officialUrl = (get(/^- 官网\s*[:：]\s*(https:\/\/\S+)/) || [])[1] || null;
@@ -102,7 +108,7 @@ function parseBrand(name) {
   const entry = cheapest([starter, regular].filter(Boolean));
 
   return {
-    name, enName, title: sec.title, link, officialUrl,
+    name, enName, title: sec.title, link, linkVerified, officialUrl,
     checkedDate: checked ? checked[1] : null,
     updatedDate: updated ? updated[1] : null,
     basis: basis ? basis[1].trim() : null,

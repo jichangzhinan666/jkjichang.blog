@@ -427,33 +427,48 @@ ${blocks}
 }
 
 // ================= 机场官网响应状态（测速页） =================
-// 静态 HTML 只输出白名单与“等待检测 / 地址待核实”，真实状态由前端读取 Worker 缓存后填入
+// 静态 HTML 只输出白名单与“地址已核实 / 等待检测 / 地址待核实”（地址核实状态来自资料库总表），真实状态由前端读取 Worker 缓存后填入
 const WS = cfg.websiteStatus;
 const WS_TARGETS = JSON.parse(fs.readFileSync(path.join(ROOT, 'worker', 'src', 'targets.json'), 'utf8')).targets;
 const WS_JS = fs.readFileSync(path.join(PUB, 'assets', 'website-status.js'), 'utf8');
+// 站长手动运行 npm run monitor:update 得到的真实单次检测结果（没有则为 null）
+const WS_SNAP_FILE = path.join(ROOT, 'data', 'website-status.json');
+const WS_SNAP = fs.existsSync(WS_SNAP_FILE) ? JSON.parse(fs.readFileSync(WS_SNAP_FILE, 'utf8')) : null;
+const bjTime = iso => new Date(Date.parse(iso) + 8 * 3600e3).toISOString().slice(0, 19).replace('T', ' ');
 function websiteStatusSection() {
   const byBrand = Object.fromEntries(WS_TARGETS.map(t => [t.brand, t]));
+  const snapById = Object.fromEntries((WS_SNAP?.results || []).filter(r => r.checkedAt).map(r => [r.id, r]));
+  const cnt = { ok: 0, slow: 0, limited: 0, error: 0, nodata: 0 };
+  let verifiedOnly = 0;
   const rows = cfg.recommendBrands.map(n => {
     const t = byBrand[n];
     const pending = !t?.monitorUrl;
-    const label = pending ? '地址待核实' : '等待检测';
-    const tip = pending ? (t?.pendingReason || '缺少已核实的官网地址') : '尚未读取到检测结果';
+    const verified = !!P[n]?.linkVerified;
+    const label = verified ? '地址已核实' : pending ? '地址待核实' : '等待检测';
+    const tip = verified ? '官网入口地址已核实（依据资料库核实记录）；尚无官网访问检测结果' : pending ? (t?.pendingReason || '缺少已核实的官网地址') : '尚未读取到检测结果';
+    const id = t?.id || M(n).slug;
+    const r = snapById[id];
+    const state = r ? r.state : 'nodata';
+    cnt[state]++;
+    if (!r && verified) verifiedOnly++;
     const go = P[n]?.link
       ? `<a class="btn sm ws-go-btn" href="${esc(P[n].link)}" target="_blank" rel="sponsored nofollow noopener noreferrer" title="访问${esc(D(n))}官网（推广链接，新标签页打开）">访问官网 ↗</a>`
       : '<span class="tag t-gray">链接待确认</span>';
-    return `<tr data-id="${esc(t?.id || M(n).slug)}" data-state="nodata">
+    return `<tr data-id="${esc(id)}" data-state="${state}"${verified ? ' data-verified="1"' : ''}>
 <td class="ws-brand" data-label="机场品牌"><a href="/airport-recommend/#${M(n).slug}">${esc(D(n))}</a></td>
-<td class="ws-status" data-label="官网响应状态"><span class="ws-st st-nodata" title="${esc(tip)}"><i class="ws-dot"></i><span class="ws-lb">${label}</span></span></td>
-<td class="num ws-ms" data-label="响应时间">—</td>
-<td class="num ws-code" data-label="HTTP 状态码">—</td>
-<td class="ws-time" data-label="最近检测时间">—</td>
+<td class="ws-status" data-label="官网响应状态"><span class="ws-st st-${r ? state : verified ? 'verified' : 'nodata'}" title="${esc(r ? r.detail || '' : tip)}"><i class="ws-dot"></i><span class="ws-lb">${esc(r ? r.label : label)}</span></span></td>
+<td class="num ws-ms" data-label="响应时间">${typeof r?.ms === 'number' ? `${r.ms} ms` : '—'}</td>
+<td class="num ws-code" data-label="HTTP 状态码">${typeof r?.code === 'number' ? r.code : '—'}</td>
+<td class="ws-time" data-label="最近检测时间">${r ? bjTime(r.checkedAt) : '—'}</td>
 <td class="ws-go" data-label="官网入口">${go}</td>
 </tr>`;
   }).join('');
   const total = cfg.recommendBrands.length;
-  const filters = [['all', '全部品牌', total], ['ok', '正常访问', 0], ['slow', '响应较慢', 0], ['limited', '访问受限', 0], ['error', '访问异常', 0], ['nodata', '暂无数据', total]];
+  const filters = [['all', '全部品牌', total], ['ok', '正常访问', cnt.ok], ['slow', '响应较慢', cnt.slow], ['limited', '访问受限', cnt.limited], ['error', '访问异常', cnt.error], ['nodata', '暂无数据', cnt.nodata]];
   const ready = WS_TARGETS.filter(t => t.monitorUrl).length;
-  return `<section class="sec ws" id="ws" aria-labelledby="status-table" data-api="${esc(WS.api)}" data-poll="${WS.pollSeconds}" data-stale="${WS.staleMinutes}">
+  const snapAt = Object.keys(snapById).length ? WS_SNAP.generatedAt : null;
+  const snapNote = snapAt ? `下表是北京时间 ${bjTime(snapAt)} 从站长电脑实际访问各官网得到的单次检测结果，不会自动更新，不是实时状态。` : '';
+  return `<section class="sec ws" id="ws" aria-labelledby="status-table" data-api="${esc(WS.api)}" data-poll="${WS.pollSeconds}" data-stale="${WS.staleMinutes}"${snapAt ? ` data-snap="${esc(snapAt)}" data-snap-region="${esc(WS_SNAP.region)}"` : ''}>
 <div class="ws-head">
 <div class="ws-title">
 <span class="ws-en">WEBSITE RESPONSE STATUS</span>
@@ -461,18 +476,18 @@ function websiteStatusSection() {
 <p class="sec-intro">定期检测各品牌官方网站的访问情况，记录官网响应状态、访问耗时及最近检测时间，帮助用户及时了解各机场官网当前的可访问情况。</p>
 </div>
 <div class="ws-side">
-<div class="ws-upd"><span>最近更新（北京时间 UTC+8）</span><b id="ws-updated">读取中…</b></div>
+<div class="ws-upd"><span>最近更新（北京时间 UTC+8）</span><b id="ws-updated">${snapAt ? bjTime(snapAt) : '读取中…'}</b></div>
 <button type="button" class="btn sm ghost ws-refresh" id="ws-refresh"><i class="ws-spin" aria-hidden="true"></i><span>刷新状态</span></button>
-<p class="ws-hint" id="ws-hint" aria-live="polite">正在读取检测结果…</p>
+<p class="ws-hint" id="ws-hint" aria-live="polite">${snapAt ? '单次检测结果' : '正在读取检测结果…'}</p>
 </div>
 </div>
-<p class="ws-notice" id="ws-notice" role="status" hidden></p>
+<p class="ws-notice" id="ws-notice" role="status"${snapAt ? `>${snapNote}` : ' hidden>'}</p>
 <div class="ws-stats">
 <div class="ws-stat"><b id="ws-c-all">${total}</b><span>收录品牌</span></div>
-<div class="ws-stat c-ok"><b id="ws-c-ok">0</b><span>正常访问</span></div>
-<div class="ws-stat c-slow"><b id="ws-c-slow">0</b><span>响应较慢</span></div>
-<div class="ws-stat c-error"><b id="ws-c-error">0</b><span>访问异常</span></div>
-<div class="ws-stat c-other"><b id="ws-c-other">${total}</b><span>受限及待检测</span></div>
+<div class="ws-stat c-ok"><b id="ws-c-ok">${cnt.ok}</b><span>正常访问</span></div>
+<div class="ws-stat c-slow"><b id="ws-c-slow">${cnt.slow}</b><span>响应较慢</span></div>
+<div class="ws-stat c-error"><b id="ws-c-error">${cnt.error}</b><span>访问异常</span></div>
+<div class="ws-stat c-other"><b id="ws-c-other">${cnt.limited + cnt.nodata}</b><span>受限及待检测</span></div>
 </div>
 <div class="ws-filter" role="group" aria-label="按官网响应状态筛选">${filters.map(([f, l, c]) => `<button type="button" data-f="${f}" aria-pressed="${f === 'all'}"><span class="ws-fd st-${f}"></span>${l} <i>${c}</i></button>`).join('')}</div>
 <div class="ws-wrap"><table class="ws-table">
@@ -484,10 +499,10 @@ function websiteStatusSection() {
 <span><i class="ws-dot st-slow"></i>响应较慢：HTTP 2xx，超过 ${WS.slowMs} ms</span>
 <span><i class="ws-dot st-limited"></i>访问受限 / 需要验证 / 跳转待核实（含 401、403、429，不代表官网失效）</span>
 <span><i class="ws-dot st-error"></i>连接超时 / 解析失败 / 证书异常 / 访问异常 / 服务器异常</span>
-<span><i class="ws-dot st-nodata"></i>等待检测 / 暂无数据 / 地址待核实 / 数据已过期</span>
+${verifiedOnly ? '<span><i class="ws-dot st-verified"></i>地址已核实：官网入口地址已核对，尚无访问检测结果</span>\n' : ''}<span><i class="ws-dot st-nodata"></i>等待检测 / 暂无数据 / 地址待核实 / 数据已过期</span>
 </div>
-<p class="note ws-note">官网响应状态由本站监测服务器定期检测，仅反映检测地点在对应时间访问官方网站的情况。不同地区、网络运营商及设备的实际访问结果可能存在差异。官网响应时间不代表机场节点延迟、线路速度或服务质量。<br>检测地点：<span id="ws-region">服务端检测</span> · 响应时间 = 从发出 HTTP 请求到收到最终响应头的耗时（不是本地 Ping、节点延迟或完整网页加载时间） · 检测地址只使用已核实的官方公开首页，不使用推广注册链接；目前已核实检测地址 ${ready} 个，其余 ${total - ready} 个品牌显示「地址待核实」。</p>
-<noscript><p class="note">需要启用 JavaScript 才能读取官网检测结果。</p></noscript>
+<p class="note ws-note">官网响应状态由本站监测服务器定期检测，仅反映检测地点在对应时间访问官方网站的情况。不同地区、网络运营商及设备的实际访问结果可能存在差异。官网响应时间不代表机场节点延迟、线路速度或服务质量。<br>检测地点：<span id="ws-region">${snapAt ? esc(WS_SNAP.region) : '服务端检测'}</span> · 响应时间 = 从发出 HTTP 请求到收到最终响应头的耗时（不是本地 Ping、节点延迟或完整网页加载时间） · 检测地址为资料库已核实的官网或官网入口首页（${ready} / ${total} 个），已去掉推广参数；部分入口首页是品牌自己的线路检测页，响应时间指该入口页的耗时。</p>
+${snapAt ? '' : '<noscript><p class="note">需要启用 JavaScript 才能读取官网检测结果。</p></noscript>'}
 <script>${WS_JS}</script>
 </section>`;
 }

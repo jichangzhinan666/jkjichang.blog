@@ -10,6 +10,8 @@
   var emptyRow = table.querySelector('tbody tr.ws-empty');
   var $ = function (id) { return document.getElementById(id); };
   var titleEl = $('status-table'), timeEl = $('ws-updated'), hintEl = $('ws-hint'), noticeEl = $('ws-notice'), regionEl = $('ws-region'), btn = $('ws-refresh');
+  // 构建时已填入表格的单次检测结果（站长手动运行，真实访问所得）
+  var SNAP = box.getAttribute('data-snap'), snapNotice = noticeEl.textContent;
   var STATES = { ok: 1, slow: 1, limited: 1, error: 1, nodata: 1 };
   var filter = 'all', loading = false, lastData = null, cooldownUntil = 0;
 
@@ -42,6 +44,9 @@
     tEl.classList.toggle('is-stale', stale);
   }
 
+  // 入口地址已核实、但没有可自动检测的官方首页：保留青色「地址已核实」，不当作检测结果
+  function keepVerified(tr, r) { return tr.hasAttribute('data-verified') && r.state === 'nodata' && !r.checkedAt; }
+
   function counts() {
     var c = { all: rows.length, ok: 0, slow: 0, limited: 0, error: 0, nodata: 0 };
     rows.forEach(function (tr) { c[tr.getAttribute('data-state')]++; });
@@ -56,13 +61,24 @@
     [].forEach.call(box.querySelectorAll('.ws-filter button'), function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-f') === filter)); });
   }
 
+  function showSnapshot() {
+    text(timeEl, fmt(SNAP));
+    text(hintEl, '单次检测结果');
+    text(regionEl, box.getAttribute('data-snap-region') || '');
+    text(noticeEl, snapNotice);
+    noticeEl.hidden = false;
+    counts(); applyFilter();
+  }
+
   function apply(data) {
+    // 接口没有比页面内置结果更新的数据时，保留页面内置的单次检测结果
+    if (SNAP && !lastData && !(Date.parse(data.generatedAt) > Date.parse(SNAP))) return showSnapshot();
     lastData = data;
     var serverNow = Date.parse(data.serverTime) || Date.now();
     var staleMs = (Number(data.staleMinutes) || STALE_MIN_DEFAULT) * 60000;
     var byId = {};
     (data.results || []).forEach(function (r) { if (r && r.id) byId[r.id] = r; });
-    rows.forEach(function (tr) { var r = byId[tr.getAttribute('data-id')]; if (r) setRow(tr, r, staleMs, serverNow); });
+    rows.forEach(function (tr) { var r = byId[tr.getAttribute('data-id')]; if (r && !keepVerified(tr, r)) setRow(tr, r, staleMs, serverNow); });
     var has = data.generatedAt && (data.results || []).length;
     var fresh = has && serverNow - Date.parse(data.generatedAt) <= staleMs;
     var live = fresh && data.source === 'worker';
@@ -71,7 +87,7 @@
     text(regionEl, data.region || '服务端检测');
     if (!has) {
       text(hintEl, '后台检测尚未产生结果');
-      text(noticeEl, '监测服务尚未返回检测结果，各品牌暂时显示「等待检测」或「地址待核实」。');
+      text(noticeEl, '监测服务尚未返回检测结果，「地址已核实」只表示官网入口地址已核对，不代表官网当前可以访问。');
     } else if (data.source === 'local') {
       text(hintEl, '本地开发检测数据（后台自动检测尚未部署）');
       text(noticeEl, '当前显示的是本地开发环境手动运行的一次真实检测结果，仅用于预览，不会自动更新。');
@@ -88,9 +104,10 @@
 
   function noService() {
     if (lastData) { apply(lastData); text(noticeEl, '暂时无法读取监测服务，下表为上次读取的检测记录。'); noticeEl.hidden = false; return; }
+    if (SNAP) return showSnapshot();
     text(timeEl, '暂无数据');
     text(hintEl, '自动检测尚未部署或暂时不可用');
-    text(noticeEl, '暂时无法读取官网监测服务（后台检测可能尚未部署），各品牌显示「等待检测」或「地址待核实」，不展示任何推测数据。');
+    text(noticeEl, '暂时无法读取官网监测服务（后台检测可能尚未部署），「地址已核实」只表示官网入口地址已核对，不代表官网当前可以访问。');
     noticeEl.hidden = false;
     counts(); applyFilter();
   }

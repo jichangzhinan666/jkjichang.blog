@@ -13,6 +13,7 @@
     "serve": "node scripts/serve.mjs 4390",
     "monitor:test": "node scripts/test-monitor.mjs",
     "monitor:local": "node scripts/monitor-local.mjs",
+    "monitor:update": "node scripts/sync-prices.mjs && node scripts/sync-monitor.mjs && node scripts/monitor-local.mjs --publish && npm run build",
     "worker:deploy": "cd worker && npx wrangler deploy",
     "indexnow": "node scripts/indexnow.mjs"
   }

@@ -178,7 +178,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 }
 
 /* ===== 机场官网响应状态（测速页） ===== */
-.ws{--ws-ok:#16A34A;--ws-slow:#EAB308;--ws-lim:#F97316;--ws-err:#DC2626;--ws-na:#94A3B8}
+.ws{--ws-ok:#16A34A;--ws-slow:#EAB308;--ws-lim:#F97316;--ws-err:#DC2626;--ws-na:#94A3B8;--ws-ver:#06B6D4}
 .ws-head{display:flex;flex-direction:column;gap:12px}
 .ws-en{display:block;font:700 12px/1 Arial,sans-serif;letter-spacing:.12em;color:var(--blue);margin-bottom:6px}
 .ws-title h2{margin:0}
@@ -204,9 +204,9 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .ws-fd{width:8px;height:8px;border-radius:50%;background:var(--blue)}
 .ws-fd.st-ok{background:var(--ws-ok)}.ws-fd.st-slow{background:var(--ws-slow)}.ws-fd.st-limited{background:var(--ws-lim)}.ws-fd.st-error{background:var(--ws-err)}.ws-fd.st-nodata{background:var(--ws-na)}
 .ws-dot{display:inline-block;width:10px;height:10px;border-radius:50%;flex:none;background:var(--ws-na)}
-.ws-dot.st-ok,.st-ok .ws-dot{background:var(--ws-ok)}.ws-dot.st-slow,.st-slow .ws-dot{background:var(--ws-slow)}.ws-dot.st-limited,.st-limited .ws-dot{background:var(--ws-lim)}.ws-dot.st-error,.st-error .ws-dot{background:var(--ws-err)}.ws-dot.st-nodata,.st-nodata .ws-dot{background:var(--ws-na)}
+.ws-dot.st-ok,.st-ok .ws-dot{background:var(--ws-ok)}.ws-dot.st-slow,.st-slow .ws-dot{background:var(--ws-slow)}.ws-dot.st-limited,.st-limited .ws-dot{background:var(--ws-lim)}.ws-dot.st-error,.st-error .ws-dot{background:var(--ws-err)}.ws-dot.st-nodata,.st-nodata .ws-dot{background:var(--ws-na)}.ws-dot.st-verified,.st-verified .ws-dot{background:var(--ws-ver)}
 .ws-st{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:14px}
-.ws-st.st-ok{color:#15803D}.ws-st.st-slow{color:#A16207}.ws-st.st-limited{color:#C2410C}.ws-st.st-error{color:var(--ws-err)}.ws-st.st-nodata{color:#64748B}
+.ws-st.st-ok{color:#15803D}.ws-st.st-slow{color:#A16207}.ws-st.st-limited{color:#C2410C}.ws-st.st-error{color:var(--ws-err)}.ws-st.st-nodata{color:#64748B}.ws-st.st-verified{color:#0E7490}
 .st-ok .ws-dot{animation:ws-breathe 2.4s ease-in-out infinite}
 .ws-legend{margin:12px 0 0}
 .ws-legend span{display:inline-flex;align-items:center;gap:6px}

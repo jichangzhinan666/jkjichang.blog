@@ -12,7 +12,7 @@
 | 项目 | 规则 |
 |---|---|
 | 检测地址 | 只用白名单里的官方公开首页（`monitorUrl`），不用带推广参数的注册链接 |
-| 地址来源 | 资料库品牌章节的「官网」字段，或 `data/monitor-overrides.json` 中人工核实的地址 |
+| 地址来源 | `data/monitor-overrides.json` 中人工核实的地址、资料库品牌章节的「官网」字段，或资料库总表已核实的官网入口首页（去掉推广参数） |
 | 安全限制 | 只允许 HTTPS、默认 443 端口；拒绝 IP 字面量、localhost、内网、链路本地（含 169.254.169.254 元数据）和 `.internal` 等地址 |
 | DNS | 可选 DoH 预检查（1.1.1.1）：识别 NXDOMAIN，以及解析到内网地址的情况 |
 | 重定向 | 手动逐跳校验，最多 5 次。只允许同一可注册域名，或 `allowHosts` 里登记的域名；否则判为「跳转待核实」 |
@@ -112,9 +112,9 @@ curl.exe http://localhost:8787/api/website-status
 
 ## 五、补充官网检测地址
 
-目前资料库里只有 FLYV（飞V）有「官网」字段（`https://flyv.site`），其余 20 个品牌显示「地址待核实」。
+21 个品牌都已有检测地址：FLYV（飞V）用资料库的「官网」字段（`https://flyv.site`），其余 20 个用已核实的官网入口首页（去掉推广参数）。
 
-核实其他品牌的官方首页后，填到 `data/monitor-overrides.json`：
+要换成其他官方首页，填到 `data/monitor-overrides.json`：
 
 ```json
 { "sites": { "灵动云": { "monitorUrl": "https://官方首页域名/", "allowHosts": [] } } }
