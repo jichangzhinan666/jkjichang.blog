@@ -49,7 +49,7 @@ export function registrableDomain(hostname) {
 
 export function hostAllowed(hostname, baseHost, allowHosts = []) {
   const h = hostname.toLowerCase();
-  if (h === baseHost.toLowerCase() || allowHosts.map(x => x.toLowerCase()).includes(h)) return true;
+  if (h === baseHost.toLowerCase() || allowHosts.some(x => h === x.toLowerCase() || h.endsWith('.' + x.toLowerCase()))) return true;
   return registrableDomain(h) === registrableDomain(baseHost);
 }
 

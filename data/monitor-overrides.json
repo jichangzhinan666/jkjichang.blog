@@ -1,4 +1,6 @@
 {
-  "_说明": "人工核实过的官方公开首页填在 sites 里，键名为资料库品牌名，例如 \"灵动云\": { \"monitorUrl\": \"https://官方首页域名/\", \"allowHosts\": [] }。只填官方首页，不填带推广参数的注册链接；allowHosts 为允许重定向到的其他官方域名。修改后运行 npm run build，并重新部署 worker（cd worker && npx wrangler deploy）。",
-  "sites": {}
+  "_说明": "人工核实过的官方公开首页填在 sites 里，键名为资料库品牌名，例如 \"灵动云\": { \"monitorUrl\": \"https://官方首页域名/\", \"allowHosts\": [] }。只填官方首页，不填带推广参数的注册链接；allowHosts 为允许重定向到的其他官方域名（含其子域名）。修改后运行 npm run build，并重新部署 worker（cd worker && npx wrangler deploy）。",
+  "sites": {
+    "飞猫云": { "allowHosts": ["fei9sjf.xyz"], "说明": "官网入口 flycat1.flycatvipaff.cc 会跳转到 fei9sjf.xyz 的线路页；站长 2026-12-23 确认为飞猫云官方" }
+  }
 }

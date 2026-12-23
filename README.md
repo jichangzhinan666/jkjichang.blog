@@ -10,6 +10,7 @@
 | `npm run serve` | 本地预览 http://localhost:4390（`/api/website-status` 读取本地检测结果） |
 | `npm run monitor:local` | 在本机对官网白名单做一次真实检测，结果只供本地预览，不会部署 |
 | `npm run monitor:update` | 从本机实际访问 21 家官网，把响应时间、状态码、检测时间写入 `data/website-status.json` 并重新构建；提交推送后线上更新 |
+| GitHub 定时任务 | `.github/workflows/website-status.yml` 约每 2 小时自动运行 `monitor:update` 并提交，线上随之更新；在 GitHub 的 Actions 页可手动触发或停用 |
 | `npm run monitor:test` | 官网检测状态判断的单元测试（不访问网络） |
 | `npm run worker:deploy` | 部署官网响应状态监测 Worker（首次部署见 `worker/README.md`） |
 | `npm run images` | 原始截图 → `public/images/speed/`，并重新生成 OG 图与图标（更换截图后运行） |

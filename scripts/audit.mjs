@@ -177,7 +177,10 @@ const mcheck = (name, status, detail) => mon.push({ name, status, detail }); // 
     if (!s) return r.state !== 'nodata' || cell(r.html, 'ws-ms') !== '—' || cell(r.html, 'ws-code') !== '—' || cell(r.html, 'ws-time') !== '—';
     return r.state !== s.state || lb !== s.label || cell(r.html, 'ws-ms') !== (s.ms == null ? '—' : `${s.ms} ms`) || cell(r.html, 'ws-code') !== (s.code == null ? '—' : String(s.code)) || cell(r.html, 'ws-time') !== bj(s.checkedAt);
   });
-  mcheck('页面检测结果与实测记录一致', badSnap.length ? 'fail' : 'pass', badSnap.length ? `异常：${badSnap.map(r => r.id).join('、')}` : `${Object.keys(snapById).length} 个品牌的状态、响应时间、状态码、检测时间逐项等于 data/website-status.json（npm run monitor:update 实际访问所得${snap ? `，${snap.generatedAt}` : ''}），页面已注明为单次检测、非实时`);
+  mcheck('页面检测结果与实测记录一致', badSnap.length ? 'fail' : 'pass', badSnap.length ? `异常：${badSnap.map(r => r.id).join('、')}` : `${Object.keys(snapById).length} 个品牌的状态、响应时间、状态码、检测时间逐项等于 data/website-status.json（npm run monitor:update 实际访问所得${snap ? `，${snap.generatedAt}` : ''}），页面已注明检测时间、检测地点与非实时`);
+  const wf = path.join(ROOT, '.github', 'workflows', 'website-status.yml');
+  const wfHours = fs.existsSync(wf) ? Number((fs.readFileSync(wf, 'utf8').match(/cron: '\d+ \*\/(\d+) \* \* \*'/) || [])[1]) : NaN;
+  mcheck('定时自动检测已配置', wfHours === cfg.websiteStatus.autoUpdateHours ? 'pass' : 'fail', `GitHub 定时任务每 ${wfHours} 小时检测一次，页面标注每 ${cfg.websiteStatus.autoUpdateHours} 小时`);
   const wrongVer = cfg.recommendBrands.filter((n, i) => !snapById[rows[i]?.id] && /ws-lb">地址已核实</.test(rows[i]?.html || '') !== !!prices.brands[n]?.linkVerified);
   mcheck('地址核实状态与资料库一致', wrongVer.length ? 'fail' : 'pass', wrongVer.length ? `异常：${wrongVer.join('、')}` : `「地址已核实」${cfg.recommendBrands.filter(n => prices.brands[n]?.linkVerified).length} 个，逐一对应资料库总表“资料核实”栏；不计入「正常访问」`);
   const local = snap;
@@ -188,7 +191,7 @@ const mcheck = (name, status, detail) => mon.push({ name, status, detail }); // 
   mcheck('403 及 429 不会被误判为官网失效', unitOk(/HTTP (401|403|429) → 访问受限/) ? 'pass' : 'fail', '401/403/429 判为橙色「访问受限」，带验证页特征时为「需要验证」');
   const wr = fs.readFileSync(path.join(ROOT, 'worker', 'wrangler.toml'), 'utf8');
   const js = fs.readFileSync(path.join(ROOT, 'public', 'assets', 'website-status.js'), 'utf8');
-  mcheck('自动更新机制正常', /crons = \["\*\/10 \* \* \* \*"\]/.test(wr) && /setInterval/.test(js) && sec.includes(`data-poll="${cfg.websiteStatus.pollSeconds}"`) ? 'pending' : 'fail', '代码已实现：Cron 每 10 分钟后台检测，前端每 60 秒读取缓存，刷新按钮只读取缓存并有 10 秒冷却。Cron 线上执行：尚未部署，未验证');
+  mcheck('Worker 实时更新机制（可选）', /crons = \["\*\/10 \* \* \* \*"\]/.test(wr) && /setInterval/.test(js) && sec.includes(`data-poll="${cfg.websiteStatus.pollSeconds}"`) ? 'pending' : 'fail', '代码已实现：Cron 每 10 分钟后台检测，前端每 60 秒读取缓存，刷新按钮只读取缓存并有 10 秒冷却。Cron 线上执行：尚未部署，未验证');
   const idx = fs.readFileSync(path.join(ROOT, 'worker', 'src', 'index.mjs'), 'utf8');
   mcheck('缓存逻辑正常', /STATUS_KV\.put/.test(idx) && /caches\.default/.test(idx) && !/searchParams/.test(idx) ? 'pending' : 'fail', '代码已实现：检测结果写入 KV，接口只读 KV 并做 30 秒边缘缓存，忽略查询参数，不提供触发检测的入口；本地预览接口已验证读取缓存。KV 线上读写：尚未部署，未验证');
   mcheck('筛选功能正常', (sec.match(/<button type="button" data-f="/g) || []).length === 6 ? 'pass' : 'fail', '6 个筛选按钮（全部品牌 / 正常访问 / 响应较慢 / 访问受限 / 访问异常 / 暂无数据），浏览器中已点击验证');

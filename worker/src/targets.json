@@ -40,7 +40,9 @@
       "brand": "飞猫云",
       "display": "飞猫云",
       "monitorUrl": "https://flycat1.flycatvipaff.cc/",
-      "allowHosts": [],
+      "allowHosts": [
+        "fei9sjf.xyz"
+      ],
       "urlSource": "资料库已核实的官网入口首页（已去掉推广参数）",
       "pendingReason": null
     },

@@ -1,0 +1,35 @@
+name: 自动检测官网响应状态
+
+# 每 2 小时实际访问一次 21 家官网，把结果写入 data/website-status.json 并提交；
+# Cloudflare Pages 收到提交后自动重新部署。间隔须与 site.config.mjs 的 autoUpdateHours 一致。
+# Cloudflare Pages 免费版每月 500 次构建，每 2 小时一次约 372 次，不建议再缩短。
+on:
+  schedule:
+    - cron: '17 */2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: website-status
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - name: 检测并构建（验收不通过则不提交）
+        run: npm run monitor:update
+      - name: 提交检测结果
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/website-status.json
+          git diff --cached --quiet && exit 0
+          git commit -m "自动更新官网检测数据"
+          git checkout -- .
+          git pull --rebase origin main
+          git push origin HEAD:main

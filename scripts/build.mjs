@@ -467,8 +467,8 @@ function websiteStatusSection() {
   const filters = [['all', '全部品牌', total], ['ok', '正常访问', cnt.ok], ['slow', '响应较慢', cnt.slow], ['limited', '访问受限', cnt.limited], ['error', '访问异常', cnt.error], ['nodata', '暂无数据', cnt.nodata]];
   const ready = WS_TARGETS.filter(t => t.monitorUrl).length;
   const snapAt = Object.keys(snapById).length ? WS_SNAP.generatedAt : null;
-  const snapNote = snapAt ? `下表是北京时间 ${bjTime(snapAt)} 从站长电脑实际访问各官网得到的单次检测结果，不会自动更新，不是实时状态。` : '';
-  return `<section class="sec ws" id="ws" aria-labelledby="status-table" data-api="${esc(WS.api)}" data-poll="${WS.pollSeconds}" data-stale="${WS.staleMinutes}"${snapAt ? ` data-snap="${esc(snapAt)}" data-snap-region="${esc(WS_SNAP.region)}"` : ''}>
+  const snapNote = snapAt ? `下表是北京时间 ${bjTime(snapAt)} 从${WS_SNAP.region}实际访问各官网得到的检测结果，约每 ${WS.autoUpdateHours} 小时自动更新一次，不是实时状态。` : '';
+  return `<section class="sec ws" id="ws" aria-labelledby="status-table" data-api="${esc(WS.api)}" data-poll="${WS.pollSeconds}" data-stale="${WS.staleMinutes}"${snapAt ? ` data-snap="${esc(snapAt)}" data-snap-region="${esc(WS_SNAP.region)}" data-snap-hours="${WS.autoUpdateHours}"` : ''}>
 <div class="ws-head">
 <div class="ws-title">
 <span class="ws-en">WEBSITE RESPONSE STATUS</span>
@@ -478,7 +478,7 @@ function websiteStatusSection() {
 <div class="ws-side">
 <div class="ws-upd"><span>最近更新（北京时间 UTC+8）</span><b id="ws-updated">${snapAt ? bjTime(snapAt) : '读取中…'}</b></div>
 <button type="button" class="btn sm ghost ws-refresh" id="ws-refresh"><i class="ws-spin" aria-hidden="true"></i><span>刷新状态</span></button>
-<p class="ws-hint" id="ws-hint" aria-live="polite">${snapAt ? '单次检测结果' : '正在读取检测结果…'}</p>
+<p class="ws-hint" id="ws-hint" aria-live="polite">${snapAt ? `约每 ${WS.autoUpdateHours} 小时自动检测` : '正在读取检测结果…'}</p>
 </div>
 </div>
 <p class="ws-notice" id="ws-notice" role="status"${snapAt ? `>${snapNote}` : ' hidden>'}</p>

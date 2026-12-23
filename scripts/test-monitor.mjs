@@ -53,6 +53,8 @@ test('超过 5 次重定向 → 访问异常', async () => {
   const r = await checkSite(T, harness(routes)); expect(r, 'error', '访问异常'); if (!/超过 5 次/.test(r.detail)) throw new Error(r.detail);
 });
 test('跳到其他域名 → 跳转待核实', async () => { const h = harness({ [T.monitorUrl]: redirect('https://unknown-landing.net/') }); expect(await checkSite(T, h), 'limited', '跳转待核实'); });
+test('跳到已登记官方域名的子域名 → 正常访问', async () => { const h = harness({ [T.monitorUrl]: redirect('https://sk1.official-alt.net/'), 'https://sk1.official-alt.net/': {} }); expect(await checkSite({ ...T, allowHosts: ['official-alt.net'] }, h), 'ok', '正常访问'); });
+test('仅后缀相似的域名不算已登记 → 跳转待核实', async () => { const h = harness({ [T.monitorUrl]: redirect('https://evilofficial-alt.net/') }); expect(await checkSite({ ...T, allowHosts: ['official-alt.net'] }, h), 'limited', '跳转待核实'); });
 test('跳到 HTTP → 跳转待核实', async () => { const h = harness({ [T.monitorUrl]: redirect('http://www.example-airport.com/') }); expect(await checkSite(T, h), 'limited', '跳转待核实'); });
 test('跳到云元数据地址 → 跳转待核实，且不发出请求', async () => { const h = harness({ [T.monitorUrl]: redirect('https://169.254.169.254/latest/meta-data/') }); const r = await checkSite(T, h); expect(r, 'limited', '跳转待核实'); if (h.calls.length !== 1) throw new Error('对元数据地址发出了请求'); });
 test('跳到 localhost → 跳转待核实', async () => { const h = harness({ [T.monitorUrl]: redirect('https://localhost/') }); expect(await checkSite(T, h), 'limited', '跳转待核实'); });

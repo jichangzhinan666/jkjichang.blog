@@ -10,7 +10,7 @@
   var emptyRow = table.querySelector('tbody tr.ws-empty');
   var $ = function (id) { return document.getElementById(id); };
   var titleEl = $('status-table'), timeEl = $('ws-updated'), hintEl = $('ws-hint'), noticeEl = $('ws-notice'), regionEl = $('ws-region'), btn = $('ws-refresh');
-  // 构建时已填入表格的单次检测结果（站长手动运行，真实访问所得）
+  // 构建时已填入表格的单次检测结果（定时任务或站长手动运行，真实访问所得）
   var SNAP = box.getAttribute('data-snap'), snapNotice = noticeEl.textContent;
   var STATES = { ok: 1, slow: 1, limited: 1, error: 1, nodata: 1 };
   var filter = 'all', loading = false, lastData = null, cooldownUntil = 0;
@@ -63,9 +63,12 @@
 
   function showSnapshot() {
     text(timeEl, fmt(SNAP));
-    text(hintEl, '单次检测结果');
+    var every = Number(box.getAttribute('data-snap-hours')) || 2;
+    var age = Math.floor((Date.now() - Date.parse(SNAP)) / 3600000);
+    text(hintEl, '约每 ' + every + ' 小时自动检测');
     text(regionEl, box.getAttribute('data-snap-region') || '');
-    text(noticeEl, snapNotice);
+    // 连续错过几次自动更新时，明确提示数据已过期
+    text(noticeEl, snapNotice + (age >= every * 3 ? '（注意：已 ' + age + ' 小时未更新，数据已过期）' : ''));
     noticeEl.hidden = false;
     counts(); applyFilter();
   }
@@ -114,6 +117,7 @@
 
   function load(manual) {
     if (loading) return;
+    if (manual && SNAP && !lastData) { location.reload(); return; }
     loading = true;
     box.classList.add('is-loading');
     if (manual) { btn.disabled = true; text(btn.querySelector('span'), '读取中…'); }

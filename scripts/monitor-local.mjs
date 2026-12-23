@@ -14,15 +14,16 @@ const cfg = data.config;
 const resolve = process.argv.includes('--no-dns') ? null : makeDohResolver();
 
 const publish = process.argv.includes('--publish');
+const onGitHub = process.env.GITHUB_ACTIONS === 'true';
 const results = await runPool(data.targets, 4, t => checkSite(t, { resolve, timeoutMs: cfg.timeoutMs, maxRedirects: cfg.maxRedirects, slowMs: cfg.slowMs }));
 const payload = {
   schema: 1,
-  source: publish ? 'manual' : 'local',
+  source: publish ? (onGitHub ? 'github' : 'manual') : 'local',
   generatedAt: new Date().toISOString(),
   intervalMinutes: cfg.intervalMinutes,
   staleMinutes: cfg.staleMinutes,
   slowMs: cfg.slowMs,
-  region: publish ? '站长电脑（单次检测）' : '本机检测（本地开发预览，未部署）',
+  region: publish ? (onGitHub ? 'GitHub 云端服务器' : '站长电脑') : '本机检测（本地开发预览，未部署）',
   run: { total: results.length, checked: results.filter(r => r.checkedAt).length, skipped: 0 },
   results: results.map(({ skipped, ...r }) => r),
 };
@@ -30,6 +31,8 @@ fs.mkdirSync(path.join(ROOT, '.monitor-cache'), { recursive: true });
 fs.writeFileSync(path.join(ROOT, '.monitor-cache', 'website-status.json'), JSON.stringify(payload, null, 2));
 for (const r of results) console.log(`${r.brand.padEnd(6, '　')} ${r.state.padEnd(7)} ${r.label}${r.code ? ` · HTTP ${r.code}` : ''}${r.ms != null ? ` · ${r.ms} ms` : ''}${r.detail ? ` · ${r.detail}` : ''}`);
 if (publish) {
+  // 一家都没有返回 HTTP 状态码，说明是检测环境断网，不覆盖上次结果
+  if (!results.some(r => r.code != null)) { console.error('所有官网都没有响应，判断为检测环境网络异常，未更新数据'); process.exit(1); }
   fs.writeFileSync(path.join(ROOT, 'data', 'website-status.json'), JSON.stringify(payload, null, 2) + '\n');
   console.log('已写入 data/website-status.json（构建后显示在测速页）');
 }

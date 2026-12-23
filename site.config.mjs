@@ -30,6 +30,7 @@ export default {
     pollSeconds: 60,              // 前端每 60 秒读取一次缓存结果
     intervalMinutes: 10,          // 后台检测周期，须与 worker/wrangler.toml 的 crons 一致
     staleMinutes: 30,             // 超过 30 分钟未更新的结果标注“数据已过期”
+    autoUpdateHours: 2,           // GitHub 定时任务的检测间隔，须与 .github/workflows/website-status.yml 的 cron 一致
     slowMs: 2000,                 // 超过 2000 ms 判定为“响应较慢”
     timeoutMs: 10000,             // 单次检测总超时
     maxRedirects: 5,              // 最多允许 5 次合法重定向
